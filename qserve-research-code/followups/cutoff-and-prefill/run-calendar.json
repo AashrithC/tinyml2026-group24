@@ -1,0 +1,406 @@
+{
+  "calibration": [
+    {
+      "id": "calibration-01-r1-cutoff1024",
+      "stage": "calibration",
+      "block": "calibration-01",
+      "repeat": 1,
+      "arm": "interleaved",
+      "cutoff": 1024,
+      "trace": "service/traces/calibration-01.json",
+      "trace_sha": "b8156fb8e7d1e2a1a6177a134116afbba48029bf3005b45de85c614472fa1ff4"
+    },
+    {
+      "id": "calibration-01-r1-cutoff1536",
+      "stage": "calibration",
+      "block": "calibration-01",
+      "repeat": 1,
+      "arm": "interleaved",
+      "cutoff": 1536,
+      "trace": "service/traces/calibration-01.json",
+      "trace_sha": "b8156fb8e7d1e2a1a6177a134116afbba48029bf3005b45de85c614472fa1ff4"
+    },
+    {
+      "id": "calibration-05-r1-cutoff1024",
+      "stage": "calibration",
+      "block": "calibration-05",
+      "repeat": 1,
+      "arm": "interleaved",
+      "cutoff": 1024,
+      "trace": "service/traces/calibration-05.json",
+      "trace_sha": "21a63e5c09758813d9636c037c1abc2e50135e90abe60172a7867cdbcad4f559"
+    },
+    {
+      "id": "calibration-05-r1-cutoff1536",
+      "stage": "calibration",
+      "block": "calibration-05",
+      "repeat": 1,
+      "arm": "interleaved",
+      "cutoff": 1536,
+      "trace": "service/traces/calibration-05.json",
+      "trace_sha": "21a63e5c09758813d9636c037c1abc2e50135e90abe60172a7867cdbcad4f559"
+    },
+    {
+      "id": "calibration-09-r1-cutoff1024",
+      "stage": "calibration",
+      "block": "calibration-09",
+      "repeat": 1,
+      "arm": "interleaved",
+      "cutoff": 1024,
+      "trace": "service/traces/calibration-09.json",
+      "trace_sha": "469c70c3dcbe933803397911a9101370fc96966dc78a5afc44933f0326dce797"
+    },
+    {
+      "id": "calibration-09-r1-cutoff1536",
+      "stage": "calibration",
+      "block": "calibration-09",
+      "repeat": 1,
+      "arm": "interleaved",
+      "cutoff": 1536,
+      "trace": "service/traces/calibration-09.json",
+      "trace_sha": "469c70c3dcbe933803397911a9101370fc96966dc78a5afc44933f0326dce797"
+    },
+    {
+      "id": "calibration-13-r1-cutoff1536",
+      "stage": "calibration",
+      "block": "calibration-13",
+      "repeat": 1,
+      "arm": "interleaved",
+      "cutoff": 1536,
+      "trace": "service/traces/calibration-13.json",
+      "trace_sha": "fa0d8dd77b98a56d2c267a613141e34ada02e28103b375c9f637e8f1554b11c7"
+    },
+    {
+      "id": "calibration-13-r1-cutoff1024",
+      "stage": "calibration",
+      "block": "calibration-13",
+      "repeat": 1,
+      "arm": "interleaved",
+      "cutoff": 1024,
+      "trace": "service/traces/calibration-13.json",
+      "trace_sha": "fa0d8dd77b98a56d2c267a613141e34ada02e28103b375c9f637e8f1554b11c7"
+    }
+  ],
+  "fresh": [
+    {
+      "id": "fresh-01-r1-cutoff1024",
+      "stage": "fresh",
+      "block": "fresh-01",
+      "repeat": 1,
+      "arm": "interleaved",
+      "cutoff": 1024,
+      "trace": "service/traces/fresh-01.json",
+      "trace_sha": "dbf4cbc8915091ce83719a6b58e0bcf7868fdbbd077209bde6664ee441ef87f9"
+    },
+    {
+      "id": "fresh-01-r1-cutoff1536",
+      "stage": "fresh",
+      "block": "fresh-01",
+      "repeat": 1,
+      "arm": "interleaved",
+      "cutoff": 1536,
+      "trace": "service/traces/fresh-01.json",
+      "trace_sha": "dbf4cbc8915091ce83719a6b58e0bcf7868fdbbd077209bde6664ee441ef87f9"
+    },
+    {
+      "id": "fresh-01-r2-cutoff1536",
+      "stage": "fresh",
+      "block": "fresh-01",
+      "repeat": 2,
+      "arm": "interleaved",
+      "cutoff": 1536,
+      "trace": "service/traces/fresh-01.json",
+      "trace_sha": "dbf4cbc8915091ce83719a6b58e0bcf7868fdbbd077209bde6664ee441ef87f9"
+    },
+    {
+      "id": "fresh-01-r2-cutoff1024",
+      "stage": "fresh",
+      "block": "fresh-01",
+      "repeat": 2,
+      "arm": "interleaved",
+      "cutoff": 1024,
+      "trace": "service/traces/fresh-01.json",
+      "trace_sha": "dbf4cbc8915091ce83719a6b58e0bcf7868fdbbd077209bde6664ee441ef87f9"
+    },
+    {
+      "id": "fresh-02-r1-cutoff1024",
+      "stage": "fresh",
+      "block": "fresh-02",
+      "repeat": 1,
+      "arm": "interleaved",
+      "cutoff": 1024,
+      "trace": "service/traces/fresh-02.json",
+      "trace_sha": "bd7796801cd5c35a9f39d32229e5dcd64150a4b0d24c99d2afe4ef4c86bc8e8a"
+    },
+    {
+      "id": "fresh-02-r1-cutoff1536",
+      "stage": "fresh",
+      "block": "fresh-02",
+      "repeat": 1,
+      "arm": "interleaved",
+      "cutoff": 1536,
+      "trace": "service/traces/fresh-02.json",
+      "trace_sha": "bd7796801cd5c35a9f39d32229e5dcd64150a4b0d24c99d2afe4ef4c86bc8e8a"
+    },
+    {
+      "id": "fresh-02-r2-cutoff1536",
+      "stage": "fresh",
+      "block": "fresh-02",
+      "repeat": 2,
+      "arm": "interleaved",
+      "cutoff": 1536,
+      "trace": "service/traces/fresh-02.json",
+      "trace_sha": "bd7796801cd5c35a9f39d32229e5dcd64150a4b0d24c99d2afe4ef4c86bc8e8a"
+    },
+    {
+      "id": "fresh-02-r2-cutoff1024",
+      "stage": "fresh",
+      "block": "fresh-02",
+      "repeat": 2,
+      "arm": "interleaved",
+      "cutoff": 1024,
+      "trace": "service/traces/fresh-02.json",
+      "trace_sha": "bd7796801cd5c35a9f39d32229e5dcd64150a4b0d24c99d2afe4ef4c86bc8e8a"
+    },
+    {
+      "id": "fresh-03-r1-cutoff1536",
+      "stage": "fresh",
+      "block": "fresh-03",
+      "repeat": 1,
+      "arm": "interleaved",
+      "cutoff": 1536,
+      "trace": "service/traces/fresh-03.json",
+      "trace_sha": "45d3c21d2787d33a27a0f8bf359d2daa3d9912c98d07a330dfe2419b1c430878"
+    },
+    {
+      "id": "fresh-03-r1-cutoff1024",
+      "stage": "fresh",
+      "block": "fresh-03",
+      "repeat": 1,
+      "arm": "interleaved",
+      "cutoff": 1024,
+      "trace": "service/traces/fresh-03.json",
+      "trace_sha": "45d3c21d2787d33a27a0f8bf359d2daa3d9912c98d07a330dfe2419b1c430878"
+    },
+    {
+      "id": "fresh-03-r2-cutoff1024",
+      "stage": "fresh",
+      "block": "fresh-03",
+      "repeat": 2,
+      "arm": "interleaved",
+      "cutoff": 1024,
+      "trace": "service/traces/fresh-03.json",
+      "trace_sha": "45d3c21d2787d33a27a0f8bf359d2daa3d9912c98d07a330dfe2419b1c430878"
+    },
+    {
+      "id": "fresh-03-r2-cutoff1536",
+      "stage": "fresh",
+      "block": "fresh-03",
+      "repeat": 2,
+      "arm": "interleaved",
+      "cutoff": 1536,
+      "trace": "service/traces/fresh-03.json",
+      "trace_sha": "45d3c21d2787d33a27a0f8bf359d2daa3d9912c98d07a330dfe2419b1c430878"
+    },
+    {
+      "id": "fresh-04-r1-cutoff1024",
+      "stage": "fresh",
+      "block": "fresh-04",
+      "repeat": 1,
+      "arm": "interleaved",
+      "cutoff": 1024,
+      "trace": "service/traces/fresh-04.json",
+      "trace_sha": "03b283cf68b911ec24c0d89d4a42d885dde447ab05a3e0ebc2d787dc64cf1375"
+    },
+    {
+      "id": "fresh-04-r1-cutoff1536",
+      "stage": "fresh",
+      "block": "fresh-04",
+      "repeat": 1,
+      "arm": "interleaved",
+      "cutoff": 1536,
+      "trace": "service/traces/fresh-04.json",
+      "trace_sha": "03b283cf68b911ec24c0d89d4a42d885dde447ab05a3e0ebc2d787dc64cf1375"
+    },
+    {
+      "id": "fresh-04-r2-cutoff1536",
+      "stage": "fresh",
+      "block": "fresh-04",
+      "repeat": 2,
+      "arm": "interleaved",
+      "cutoff": 1536,
+      "trace": "service/traces/fresh-04.json",
+      "trace_sha": "03b283cf68b911ec24c0d89d4a42d885dde447ab05a3e0ebc2d787dc64cf1375"
+    },
+    {
+      "id": "fresh-04-r2-cutoff1024",
+      "stage": "fresh",
+      "block": "fresh-04",
+      "repeat": 2,
+      "arm": "interleaved",
+      "cutoff": 1024,
+      "trace": "service/traces/fresh-04.json",
+      "trace_sha": "03b283cf68b911ec24c0d89d4a42d885dde447ab05a3e0ebc2d787dc64cf1375"
+    },
+    {
+      "id": "fresh-05-r1-cutoff1536",
+      "stage": "fresh",
+      "block": "fresh-05",
+      "repeat": 1,
+      "arm": "interleaved",
+      "cutoff": 1536,
+      "trace": "service/traces/fresh-05.json",
+      "trace_sha": "6a1c7f481f2ba2d98e70dd137c7c6ec199f586eb7373b76c890db091061abf36"
+    },
+    {
+      "id": "fresh-05-r1-cutoff1024",
+      "stage": "fresh",
+      "block": "fresh-05",
+      "repeat": 1,
+      "arm": "interleaved",
+      "cutoff": 1024,
+      "trace": "service/traces/fresh-05.json",
+      "trace_sha": "6a1c7f481f2ba2d98e70dd137c7c6ec199f586eb7373b76c890db091061abf36"
+    },
+    {
+      "id": "fresh-05-r2-cutoff1024",
+      "stage": "fresh",
+      "block": "fresh-05",
+      "repeat": 2,
+      "arm": "interleaved",
+      "cutoff": 1024,
+      "trace": "service/traces/fresh-05.json",
+      "trace_sha": "6a1c7f481f2ba2d98e70dd137c7c6ec199f586eb7373b76c890db091061abf36"
+    },
+    {
+      "id": "fresh-05-r2-cutoff1536",
+      "stage": "fresh",
+      "block": "fresh-05",
+      "repeat": 2,
+      "arm": "interleaved",
+      "cutoff": 1536,
+      "trace": "service/traces/fresh-05.json",
+      "trace_sha": "6a1c7f481f2ba2d98e70dd137c7c6ec199f586eb7373b76c890db091061abf36"
+    },
+    {
+      "id": "fresh-06-r1-cutoff1024",
+      "stage": "fresh",
+      "block": "fresh-06",
+      "repeat": 1,
+      "arm": "interleaved",
+      "cutoff": 1024,
+      "trace": "service/traces/fresh-06.json",
+      "trace_sha": "0bd0620061e5fb3ecc2429f79e469f6aba1e5c52c77ae1b05fcb7a18500fc57a"
+    },
+    {
+      "id": "fresh-06-r1-cutoff1536",
+      "stage": "fresh",
+      "block": "fresh-06",
+      "repeat": 1,
+      "arm": "interleaved",
+      "cutoff": 1536,
+      "trace": "service/traces/fresh-06.json",
+      "trace_sha": "0bd0620061e5fb3ecc2429f79e469f6aba1e5c52c77ae1b05fcb7a18500fc57a"
+    },
+    {
+      "id": "fresh-06-r2-cutoff1536",
+      "stage": "fresh",
+      "block": "fresh-06",
+      "repeat": 2,
+      "arm": "interleaved",
+      "cutoff": 1536,
+      "trace": "service/traces/fresh-06.json",
+      "trace_sha": "0bd0620061e5fb3ecc2429f79e469f6aba1e5c52c77ae1b05fcb7a18500fc57a"
+    },
+    {
+      "id": "fresh-06-r2-cutoff1024",
+      "stage": "fresh",
+      "block": "fresh-06",
+      "repeat": 2,
+      "arm": "interleaved",
+      "cutoff": 1024,
+      "trace": "service/traces/fresh-06.json",
+      "trace_sha": "0bd0620061e5fb3ecc2429f79e469f6aba1e5c52c77ae1b05fcb7a18500fc57a"
+    },
+    {
+      "id": "fresh-07-r1-cutoff1024",
+      "stage": "fresh",
+      "block": "fresh-07",
+      "repeat": 1,
+      "arm": "interleaved",
+      "cutoff": 1024,
+      "trace": "service/traces/fresh-07.json",
+      "trace_sha": "476da9e4d2ef319c82030225d157b920cc2f8a605f7a6d221f95221c51c80dca"
+    },
+    {
+      "id": "fresh-07-r1-cutoff1536",
+      "stage": "fresh",
+      "block": "fresh-07",
+      "repeat": 1,
+      "arm": "interleaved",
+      "cutoff": 1536,
+      "trace": "service/traces/fresh-07.json",
+      "trace_sha": "476da9e4d2ef319c82030225d157b920cc2f8a605f7a6d221f95221c51c80dca"
+    },
+    {
+      "id": "fresh-07-r2-cutoff1536",
+      "stage": "fresh",
+      "block": "fresh-07",
+      "repeat": 2,
+      "arm": "interleaved",
+      "cutoff": 1536,
+      "trace": "service/traces/fresh-07.json",
+      "trace_sha": "476da9e4d2ef319c82030225d157b920cc2f8a605f7a6d221f95221c51c80dca"
+    },
+    {
+      "id": "fresh-07-r2-cutoff1024",
+      "stage": "fresh",
+      "block": "fresh-07",
+      "repeat": 2,
+      "arm": "interleaved",
+      "cutoff": 1024,
+      "trace": "service/traces/fresh-07.json",
+      "trace_sha": "476da9e4d2ef319c82030225d157b920cc2f8a605f7a6d221f95221c51c80dca"
+    },
+    {
+      "id": "fresh-08-r1-cutoff1536",
+      "stage": "fresh",
+      "block": "fresh-08",
+      "repeat": 1,
+      "arm": "interleaved",
+      "cutoff": 1536,
+      "trace": "service/traces/fresh-08.json",
+      "trace_sha": "1e57e4e3f0e66d81a5742717e362926673be5ebd741b34b3bf16c6d8812ff813"
+    },
+    {
+      "id": "fresh-08-r1-cutoff1024",
+      "stage": "fresh",
+      "block": "fresh-08",
+      "repeat": 1,
+      "arm": "interleaved",
+      "cutoff": 1024,
+      "trace": "service/traces/fresh-08.json",
+      "trace_sha": "1e57e4e3f0e66d81a5742717e362926673be5ebd741b34b3bf16c6d8812ff813"
+    },
+    {
+      "id": "fresh-08-r2-cutoff1024",
+      "stage": "fresh",
+      "block": "fresh-08",
+      "repeat": 2,
+      "arm": "interleaved",
+      "cutoff": 1024,
+      "trace": "service/traces/fresh-08.json",
+      "trace_sha": "1e57e4e3f0e66d81a5742717e362926673be5ebd741b34b3bf16c6d8812ff813"
+    },
+    {
+      "id": "fresh-08-r2-cutoff1536",
+      "stage": "fresh",
+      "block": "fresh-08",
+      "repeat": 2,
+      "arm": "interleaved",
+      "cutoff": 1536,
+      "trace": "service/traces/fresh-08.json",
+      "trace_sha": "1e57e4e3f0e66d81a5742717e362926673be5ebd741b34b3bf16c6d8812ff813"
+    }
+  ]
+}

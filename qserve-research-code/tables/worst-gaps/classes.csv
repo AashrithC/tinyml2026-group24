@@ -1,0 +1,38 @@
+stage,arm,repeat,worst_gap_contains,individual_prompt_call_over_100ms,scored_users
+confirmation,consecutive,1,layer group,False,438
+confirmation,consecutive,1,whole below threshold,False,119
+confirmation,consecutive,1,whole below threshold,True,3
+confirmation,interleaved,1,layer group,False,39
+confirmation,interleaved,1,whole below threshold,False,477
+confirmation,interleaved,1,whole below threshold,True,35
+confirmation,interleaved,2,layer group,False,43
+confirmation,interleaved,2,whole below threshold,False,474
+confirmation,interleaved,2,whole below threshold,True,35
+confirmation,native,1,whole at or above threshold,False,1
+confirmation,native,1,whole at or above threshold,True,415
+confirmation,native,1,whole below threshold,False,101
+confirmation,native,1,whole below threshold,True,42
+confirmation,whole,1,whole at or above threshold,True,438
+confirmation,whole,1,whole below threshold,False,114
+confirmation,whole,1,whole below threshold,True,3
+confirmation,whole,2,whole at or above threshold,False,1
+confirmation,whole,2,whole at or above threshold,True,437
+confirmation,whole,2,whole below threshold,False,118
+confirmation,whole,2,whole below threshold,True,3
+development,consecutive,1,layer group,False,159
+development,consecutive,1,layer group,True,16
+development,consecutive,1,whole below threshold,False,12
+development,consecutive,1,whole below threshold,True,4
+development,interleaved,1,layer group,False,7
+development,interleaved,1,whole below threshold,False,141
+development,interleaved,1,whole below threshold,True,42
+development,native,1,whole at or above threshold,True,169
+development,native,1,whole below threshold,False,7
+development,native,1,whole below threshold,True,15
+development,whole,1,whole at or above threshold,True,175
+development,whole,1,whole below threshold,False,12
+development,whole,1,whole below threshold,True,4
+transfer,interleaved,1,layer group,True,28
+transfer,interleaved,1,whole below threshold,False,113
+transfer,whole,1,whole at or above threshold,True,127
+transfer,whole,1,whole below threshold,False,15

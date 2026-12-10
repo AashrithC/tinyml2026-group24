@@ -1,0 +1,1549 @@
+{
+  "questions": 48,
+  "runs": 192,
+  "job": "31140519",
+  "node": "node3405",
+  "pids": [
+    1539031,
+    1539092
+  ],
+  "same_first_token_quartets": 48,
+  "counts": {
+    "installed": {
+      "eot": 96,
+      "unparsed": 15,
+      "correct": 61,
+      "r1_correct": 33,
+      "r2_correct": 28,
+      "equal_text": 4,
+      "equal_visible_ids": 4,
+      "equal_raw_ids": 4,
+      "different_text_same_answer": 25,
+      "both_parse_different_answers": 9,
+      "any_missing_pair": 11,
+      "different_text_any_missing": 10,
+      "equal_text_and_missing": 1
+    },
+    "owner": {
+      "eot": 96,
+      "unparsed": 18,
+      "correct": 58,
+      "r1_correct": 29,
+      "r2_correct": 29,
+      "equal_text": 48,
+      "equal_visible_ids": 48,
+      "equal_raw_ids": 48,
+      "different_text_same_answer": 0,
+      "both_parse_different_answers": 0,
+      "any_missing_pair": 9,
+      "different_text_any_missing": 0,
+      "equal_text_and_missing": 9
+    }
+  },
+  "owner_minus_installed_text_disagreement": {
+    "estimate": -0.9166666666666666,
+    "article_or_question_resampling_unit": "question",
+    "interval_95": [
+      -0.9791666666666666,
+      -0.8333333333333334
+    ]
+  },
+  "owner_minus_installed_accuracy": {
+    "estimate": -0.03125,
+    "article_or_question_resampling_unit": "question",
+    "interval_95": [
+      -0.125,
+      0.0625
+    ]
+  },
+  "rows": [
+    {
+      "id": "x00",
+      "source_row": 788,
+      "gold": "100",
+      "installed": {
+        "same_text": false,
+        "answers": [
+          "100",
+          null
+        ],
+        "common_prefix": 20,
+        "lengths": [
+          144,
+          99
+        ],
+        "correct": 1
+      },
+      "owner": {
+        "same_text": true,
+        "answers": [
+          null,
+          null
+        ],
+        "common_prefix": 90,
+        "lengths": [
+          90,
+          90
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "x01",
+      "source_row": 958,
+      "gold": "40",
+      "installed": {
+        "same_text": false,
+        "answers": [
+          "40",
+          "40"
+        ],
+        "common_prefix": 65,
+        "lengths": [
+          103,
+          95
+        ],
+        "correct": 2
+      },
+      "owner": {
+        "same_text": true,
+        "answers": [
+          "40",
+          "40"
+        ],
+        "common_prefix": 95,
+        "lengths": [
+          95,
+          95
+        ],
+        "correct": 2
+      }
+    },
+    {
+      "id": "x02",
+      "source_row": 294,
+      "gold": "3",
+      "installed": {
+        "same_text": false,
+        "answers": [
+          "3",
+          "3"
+        ],
+        "common_prefix": 3,
+        "lengths": [
+          115,
+          132
+        ],
+        "correct": 2
+      },
+      "owner": {
+        "same_text": true,
+        "answers": [
+          "3",
+          "3"
+        ],
+        "common_prefix": 122,
+        "lengths": [
+          122,
+          122
+        ],
+        "correct": 2
+      }
+    },
+    {
+      "id": "x03",
+      "source_row": 65,
+      "gold": "36",
+      "installed": {
+        "same_text": false,
+        "answers": [
+          "36",
+          "36"
+        ],
+        "common_prefix": 16,
+        "lengths": [
+          150,
+          113
+        ],
+        "correct": 2
+      },
+      "owner": {
+        "same_text": true,
+        "answers": [
+          "36",
+          "36"
+        ],
+        "common_prefix": 142,
+        "lengths": [
+          142,
+          142
+        ],
+        "correct": 2
+      }
+    },
+    {
+      "id": "x04",
+      "source_row": 116,
+      "gold": "42",
+      "installed": {
+        "same_text": false,
+        "answers": [
+          "42",
+          null
+        ],
+        "common_prefix": 42,
+        "lengths": [
+          186,
+          112
+        ],
+        "correct": 1
+      },
+      "owner": {
+        "same_text": true,
+        "answers": [
+          "64",
+          "64"
+        ],
+        "common_prefix": 129,
+        "lengths": [
+          129,
+          129
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "x05",
+      "source_row": 496,
+      "gold": "38",
+      "installed": {
+        "same_text": true,
+        "answers": [
+          "38",
+          "38"
+        ],
+        "common_prefix": 104,
+        "lengths": [
+          104,
+          104
+        ],
+        "correct": 2
+      },
+      "owner": {
+        "same_text": true,
+        "answers": [
+          "38",
+          "38"
+        ],
+        "common_prefix": 104,
+        "lengths": [
+          104,
+          104
+        ],
+        "correct": 2
+      }
+    },
+    {
+      "id": "x06",
+      "source_row": 823,
+      "gold": "14",
+      "installed": {
+        "same_text": false,
+        "answers": [
+          "18",
+          "18"
+        ],
+        "common_prefix": 5,
+        "lengths": [
+          155,
+          139
+        ],
+        "correct": 0
+      },
+      "owner": {
+        "same_text": true,
+        "answers": [
+          "18",
+          "18"
+        ],
+        "common_prefix": 144,
+        "lengths": [
+          144,
+          144
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "x07",
+      "source_row": 933,
+      "gold": "15",
+      "installed": {
+        "same_text": false,
+        "answers": [
+          "15",
+          "15"
+        ],
+        "common_prefix": 34,
+        "lengths": [
+          181,
+          107
+        ],
+        "correct": 2
+      },
+      "owner": {
+        "same_text": true,
+        "answers": [
+          "15",
+          "15"
+        ],
+        "common_prefix": 190,
+        "lengths": [
+          190,
+          190
+        ],
+        "correct": 2
+      }
+    },
+    {
+      "id": "x08",
+      "source_row": 966,
+      "gold": "48",
+      "installed": {
+        "same_text": false,
+        "answers": [
+          "48",
+          "36"
+        ],
+        "common_prefix": 5,
+        "lengths": [
+          177,
+          144
+        ],
+        "correct": 1
+      },
+      "owner": {
+        "same_text": true,
+        "answers": [
+          null,
+          null
+        ],
+        "common_prefix": 144,
+        "lengths": [
+          144,
+          144
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "x09",
+      "source_row": 56,
+      "gold": "3",
+      "installed": {
+        "same_text": false,
+        "answers": [
+          null,
+          null
+        ],
+        "common_prefix": 65,
+        "lengths": [
+          102,
+          100
+        ],
+        "correct": 0
+      },
+      "owner": {
+        "same_text": true,
+        "answers": [
+          null,
+          null
+        ],
+        "common_prefix": 100,
+        "lengths": [
+          100,
+          100
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "x10",
+      "source_row": 943,
+      "gold": "50",
+      "installed": {
+        "same_text": false,
+        "answers": [
+          null,
+          "50"
+        ],
+        "common_prefix": 4,
+        "lengths": [
+          166,
+          113
+        ],
+        "correct": 1
+      },
+      "owner": {
+        "same_text": true,
+        "answers": [
+          "110",
+          "110"
+        ],
+        "common_prefix": 104,
+        "lengths": [
+          104,
+          104
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "x11",
+      "source_row": 226,
+      "gold": "33",
+      "installed": {
+        "same_text": false,
+        "answers": [
+          "33",
+          "33"
+        ],
+        "common_prefix": 3,
+        "lengths": [
+          245,
+          222
+        ],
+        "correct": 2
+      },
+      "owner": {
+        "same_text": true,
+        "answers": [
+          "39",
+          "39"
+        ],
+        "common_prefix": 190,
+        "lengths": [
+          190,
+          190
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "x12",
+      "source_row": 1293,
+      "gold": "140000",
+      "installed": {
+        "same_text": false,
+        "answers": [
+          "140000",
+          "140000"
+        ],
+        "common_prefix": 28,
+        "lengths": [
+          87,
+          74
+        ],
+        "correct": 2
+      },
+      "owner": {
+        "same_text": true,
+        "answers": [
+          "140000",
+          "140000"
+        ],
+        "common_prefix": 78,
+        "lengths": [
+          78,
+          78
+        ],
+        "correct": 2
+      }
+    },
+    {
+      "id": "x13",
+      "source_row": 1210,
+      "gold": "288",
+      "installed": {
+        "same_text": false,
+        "answers": [
+          "288",
+          "288"
+        ],
+        "common_prefix": 28,
+        "lengths": [
+          96,
+          70
+        ],
+        "correct": 2
+      },
+      "owner": {
+        "same_text": true,
+        "answers": [
+          "288",
+          "288"
+        ],
+        "common_prefix": 84,
+        "lengths": [
+          84,
+          84
+        ],
+        "correct": 2
+      }
+    },
+    {
+      "id": "x14",
+      "source_row": 404,
+      "gold": "22",
+      "installed": {
+        "same_text": false,
+        "answers": [
+          "22",
+          "17.6"
+        ],
+        "common_prefix": 17,
+        "lengths": [
+          119,
+          121
+        ],
+        "correct": 1
+      },
+      "owner": {
+        "same_text": true,
+        "answers": [
+          "22",
+          "22"
+        ],
+        "common_prefix": 123,
+        "lengths": [
+          123,
+          123
+        ],
+        "correct": 2
+      }
+    },
+    {
+      "id": "x15",
+      "source_row": 555,
+      "gold": "2",
+      "installed": {
+        "same_text": false,
+        "answers": [
+          "2",
+          "2"
+        ],
+        "common_prefix": 15,
+        "lengths": [
+          111,
+          123
+        ],
+        "correct": 2
+      },
+      "owner": {
+        "same_text": true,
+        "answers": [
+          "2",
+          "2"
+        ],
+        "common_prefix": 136,
+        "lengths": [
+          136,
+          136
+        ],
+        "correct": 2
+      }
+    },
+    {
+      "id": "x16",
+      "source_row": 688,
+      "gold": "100",
+      "installed": {
+        "same_text": false,
+        "answers": [
+          "100",
+          null
+        ],
+        "common_prefix": 49,
+        "lengths": [
+          120,
+          121
+        ],
+        "correct": 1
+      },
+      "owner": {
+        "same_text": true,
+        "answers": [
+          null,
+          null
+        ],
+        "common_prefix": 116,
+        "lengths": [
+          116,
+          116
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "x17",
+      "source_row": 1242,
+      "gold": "20",
+      "installed": {
+        "same_text": false,
+        "answers": [
+          "20",
+          "20"
+        ],
+        "common_prefix": 63,
+        "lengths": [
+          137,
+          112
+        ],
+        "correct": 2
+      },
+      "owner": {
+        "same_text": true,
+        "answers": [
+          "20",
+          "20"
+        ],
+        "common_prefix": 109,
+        "lengths": [
+          109,
+          109
+        ],
+        "correct": 2
+      }
+    },
+    {
+      "id": "x18",
+      "source_row": 714,
+      "gold": "10",
+      "installed": {
+        "same_text": false,
+        "answers": [
+          "10",
+          null
+        ],
+        "common_prefix": 20,
+        "lengths": [
+          103,
+          113
+        ],
+        "correct": 1
+      },
+      "owner": {
+        "same_text": true,
+        "answers": [
+          "10",
+          "10"
+        ],
+        "common_prefix": 112,
+        "lengths": [
+          112,
+          112
+        ],
+        "correct": 2
+      }
+    },
+    {
+      "id": "x19",
+      "source_row": 223,
+      "gold": "20000",
+      "installed": {
+        "same_text": false,
+        "answers": [
+          "20000",
+          "20000"
+        ],
+        "common_prefix": 22,
+        "lengths": [
+          84,
+          71
+        ],
+        "correct": 2
+      },
+      "owner": {
+        "same_text": true,
+        "answers": [
+          "20000",
+          "20000"
+        ],
+        "common_prefix": 70,
+        "lengths": [
+          70,
+          70
+        ],
+        "correct": 2
+      }
+    },
+    {
+      "id": "x20",
+      "source_row": 1036,
+      "gold": "10",
+      "installed": {
+        "same_text": false,
+        "answers": [
+          "10",
+          "10"
+        ],
+        "common_prefix": 3,
+        "lengths": [
+          125,
+          107
+        ],
+        "correct": 2
+      },
+      "owner": {
+        "same_text": true,
+        "answers": [
+          "10",
+          "10"
+        ],
+        "common_prefix": 108,
+        "lengths": [
+          108,
+          108
+        ],
+        "correct": 2
+      }
+    },
+    {
+      "id": "x21",
+      "source_row": 608,
+      "gold": "8",
+      "installed": {
+        "same_text": false,
+        "answers": [
+          "8",
+          "2.5"
+        ],
+        "common_prefix": 68,
+        "lengths": [
+          212,
+          197
+        ],
+        "correct": 1
+      },
+      "owner": {
+        "same_text": true,
+        "answers": [
+          "8",
+          "8"
+        ],
+        "common_prefix": 177,
+        "lengths": [
+          177,
+          177
+        ],
+        "correct": 2
+      }
+    },
+    {
+      "id": "x22",
+      "source_row": 1049,
+      "gold": "20",
+      "installed": {
+        "same_text": true,
+        "answers": [
+          "20",
+          "20"
+        ],
+        "common_prefix": 93,
+        "lengths": [
+          93,
+          93
+        ],
+        "correct": 2
+      },
+      "owner": {
+        "same_text": true,
+        "answers": [
+          "20",
+          "20"
+        ],
+        "common_prefix": 109,
+        "lengths": [
+          109,
+          109
+        ],
+        "correct": 2
+      }
+    },
+    {
+      "id": "x23",
+      "source_row": 934,
+      "gold": "410",
+      "installed": {
+        "same_text": false,
+        "answers": [
+          "10.93",
+          "10.93"
+        ],
+        "common_prefix": 11,
+        "lengths": [
+          178,
+          154
+        ],
+        "correct": 0
+      },
+      "owner": {
+        "same_text": true,
+        "answers": [
+          "10.93",
+          "10.93"
+        ],
+        "common_prefix": 161,
+        "lengths": [
+          161,
+          161
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "x24",
+      "source_row": 639,
+      "gold": "216",
+      "installed": {
+        "same_text": false,
+        "answers": [
+          "216",
+          "216"
+        ],
+        "common_prefix": 22,
+        "lengths": [
+          109,
+          93
+        ],
+        "correct": 2
+      },
+      "owner": {
+        "same_text": true,
+        "answers": [
+          "216",
+          "216"
+        ],
+        "common_prefix": 108,
+        "lengths": [
+          108,
+          108
+        ],
+        "correct": 2
+      }
+    },
+    {
+      "id": "x25",
+      "source_row": 1227,
+      "gold": "66",
+      "installed": {
+        "same_text": false,
+        "answers": [
+          "42",
+          "34"
+        ],
+        "common_prefix": 20,
+        "lengths": [
+          156,
+          122
+        ],
+        "correct": 0
+      },
+      "owner": {
+        "same_text": true,
+        "answers": [
+          "34",
+          "34"
+        ],
+        "common_prefix": 138,
+        "lengths": [
+          138,
+          138
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "x26",
+      "source_row": 67,
+      "gold": "595",
+      "installed": {
+        "same_text": false,
+        "answers": [
+          "595",
+          "595"
+        ],
+        "common_prefix": 6,
+        "lengths": [
+          113,
+          118
+        ],
+        "correct": 2
+      },
+      "owner": {
+        "same_text": true,
+        "answers": [
+          "595",
+          "595"
+        ],
+        "common_prefix": 118,
+        "lengths": [
+          118,
+          118
+        ],
+        "correct": 2
+      }
+    },
+    {
+      "id": "x27",
+      "source_row": 912,
+      "gold": "6",
+      "installed": {
+        "same_text": false,
+        "answers": [
+          "7",
+          "8"
+        ],
+        "common_prefix": 29,
+        "lengths": [
+          150,
+          143
+        ],
+        "correct": 0
+      },
+      "owner": {
+        "same_text": true,
+        "answers": [
+          null,
+          null
+        ],
+        "common_prefix": 140,
+        "lengths": [
+          140,
+          140
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "x28",
+      "source_row": 792,
+      "gold": "75",
+      "installed": {
+        "same_text": false,
+        "answers": [
+          "75",
+          "75"
+        ],
+        "common_prefix": 21,
+        "lengths": [
+          107,
+          111
+        ],
+        "correct": 2
+      },
+      "owner": {
+        "same_text": true,
+        "answers": [
+          "75",
+          "75"
+        ],
+        "common_prefix": 117,
+        "lengths": [
+          117,
+          117
+        ],
+        "correct": 2
+      }
+    },
+    {
+      "id": "x29",
+      "source_row": 163,
+      "gold": "50",
+      "installed": {
+        "same_text": false,
+        "answers": [
+          "50",
+          "50"
+        ],
+        "common_prefix": 42,
+        "lengths": [
+          119,
+          106
+        ],
+        "correct": 2
+      },
+      "owner": {
+        "same_text": true,
+        "answers": [
+          "50",
+          "50"
+        ],
+        "common_prefix": 110,
+        "lengths": [
+          110,
+          110
+        ],
+        "correct": 2
+      }
+    },
+    {
+      "id": "x30",
+      "source_row": 240,
+      "gold": "21",
+      "installed": {
+        "same_text": false,
+        "answers": [
+          "21",
+          "21"
+        ],
+        "common_prefix": 19,
+        "lengths": [
+          102,
+          131
+        ],
+        "correct": 2
+      },
+      "owner": {
+        "same_text": true,
+        "answers": [
+          "21",
+          "21"
+        ],
+        "common_prefix": 102,
+        "lengths": [
+          102,
+          102
+        ],
+        "correct": 2
+      }
+    },
+    {
+      "id": "x31",
+      "source_row": 501,
+      "gold": "273",
+      "installed": {
+        "same_text": false,
+        "answers": [
+          "273",
+          "273"
+        ],
+        "common_prefix": 3,
+        "lengths": [
+          105,
+          112
+        ],
+        "correct": 2
+      },
+      "owner": {
+        "same_text": true,
+        "answers": [
+          "273",
+          "273"
+        ],
+        "common_prefix": 106,
+        "lengths": [
+          106,
+          106
+        ],
+        "correct": 2
+      }
+    },
+    {
+      "id": "x32",
+      "source_row": 724,
+      "gold": "18",
+      "installed": {
+        "same_text": false,
+        "answers": [
+          "38",
+          "30"
+        ],
+        "common_prefix": 35,
+        "lengths": [
+          164,
+          177
+        ],
+        "correct": 0
+      },
+      "owner": {
+        "same_text": true,
+        "answers": [
+          "30",
+          "30"
+        ],
+        "common_prefix": 185,
+        "lengths": [
+          185,
+          185
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "x33",
+      "source_row": 630,
+      "gold": "10",
+      "installed": {
+        "same_text": false,
+        "answers": [
+          "10",
+          "10"
+        ],
+        "common_prefix": 32,
+        "lengths": [
+          110,
+          126
+        ],
+        "correct": 2
+      },
+      "owner": {
+        "same_text": true,
+        "answers": [
+          "10",
+          "10"
+        ],
+        "common_prefix": 171,
+        "lengths": [
+          171,
+          171
+        ],
+        "correct": 2
+      }
+    },
+    {
+      "id": "x34",
+      "source_row": 420,
+      "gold": "17000",
+      "installed": {
+        "same_text": false,
+        "answers": [
+          "17000",
+          "19500"
+        ],
+        "common_prefix": 53,
+        "lengths": [
+          89,
+          99
+        ],
+        "correct": 1
+      },
+      "owner": {
+        "same_text": true,
+        "answers": [
+          "15000",
+          "15000"
+        ],
+        "common_prefix": 89,
+        "lengths": [
+          89,
+          89
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "x35",
+      "source_row": 573,
+      "gold": "600",
+      "installed": {
+        "same_text": false,
+        "answers": [
+          "1000",
+          "2000"
+        ],
+        "common_prefix": 7,
+        "lengths": [
+          84,
+          97
+        ],
+        "correct": 0
+      },
+      "owner": {
+        "same_text": true,
+        "answers": [
+          "600",
+          "600"
+        ],
+        "common_prefix": 95,
+        "lengths": [
+          95,
+          95
+        ],
+        "correct": 2
+      }
+    },
+    {
+      "id": "x36",
+      "source_row": 1311,
+      "gold": "594",
+      "installed": {
+        "same_text": true,
+        "answers": [
+          null,
+          null
+        ],
+        "common_prefix": 68,
+        "lengths": [
+          68,
+          68
+        ],
+        "correct": 0
+      },
+      "owner": {
+        "same_text": true,
+        "answers": [
+          null,
+          null
+        ],
+        "common_prefix": 67,
+        "lengths": [
+          67,
+          67
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "x37",
+      "source_row": 530,
+      "gold": "36",
+      "installed": {
+        "same_text": false,
+        "answers": [
+          "40",
+          "40"
+        ],
+        "common_prefix": 5,
+        "lengths": [
+          110,
+          161
+        ],
+        "correct": 0
+      },
+      "owner": {
+        "same_text": true,
+        "answers": [
+          "48",
+          "48"
+        ],
+        "common_prefix": 110,
+        "lengths": [
+          110,
+          110
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "x38",
+      "source_row": 478,
+      "gold": "621",
+      "installed": {
+        "same_text": false,
+        "answers": [
+          null,
+          "621"
+        ],
+        "common_prefix": 49,
+        "lengths": [
+          129,
+          133
+        ],
+        "correct": 1
+      },
+      "owner": {
+        "same_text": true,
+        "answers": [
+          null,
+          null
+        ],
+        "common_prefix": 126,
+        "lengths": [
+          126,
+          126
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "x39",
+      "source_row": 460,
+      "gold": "84",
+      "installed": {
+        "same_text": false,
+        "answers": [
+          "84",
+          "84"
+        ],
+        "common_prefix": 15,
+        "lengths": [
+          87,
+          97
+        ],
+        "correct": 2
+      },
+      "owner": {
+        "same_text": true,
+        "answers": [
+          "84",
+          "84"
+        ],
+        "common_prefix": 88,
+        "lengths": [
+          88,
+          88
+        ],
+        "correct": 2
+      }
+    },
+    {
+      "id": "x40",
+      "source_row": 1093,
+      "gold": "144",
+      "installed": {
+        "same_text": false,
+        "answers": [
+          null,
+          "144"
+        ],
+        "common_prefix": 5,
+        "lengths": [
+          169,
+          176
+        ],
+        "correct": 1
+      },
+      "owner": {
+        "same_text": true,
+        "answers": [
+          null,
+          null
+        ],
+        "common_prefix": 164,
+        "lengths": [
+          164,
+          164
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "x41",
+      "source_row": 880,
+      "gold": "10",
+      "installed": {
+        "same_text": false,
+        "answers": [
+          null,
+          null
+        ],
+        "common_prefix": 5,
+        "lengths": [
+          55,
+          68
+        ],
+        "correct": 0
+      },
+      "owner": {
+        "same_text": true,
+        "answers": [
+          "10",
+          "10"
+        ],
+        "common_prefix": 83,
+        "lengths": [
+          83,
+          83
+        ],
+        "correct": 2
+      }
+    },
+    {
+      "id": "x42",
+      "source_row": 1157,
+      "gold": "3",
+      "installed": {
+        "same_text": false,
+        "answers": [
+          "3",
+          "3"
+        ],
+        "common_prefix": 9,
+        "lengths": [
+          100,
+          96
+        ],
+        "correct": 2
+      },
+      "owner": {
+        "same_text": true,
+        "answers": [
+          "3",
+          "3"
+        ],
+        "common_prefix": 102,
+        "lengths": [
+          102,
+          102
+        ],
+        "correct": 2
+      }
+    },
+    {
+      "id": "x43",
+      "source_row": 267,
+      "gold": "91",
+      "installed": {
+        "same_text": false,
+        "answers": [
+          "35",
+          "43"
+        ],
+        "common_prefix": 46,
+        "lengths": [
+          171,
+          187
+        ],
+        "correct": 0
+      },
+      "owner": {
+        "same_text": true,
+        "answers": [
+          "35",
+          "35"
+        ],
+        "common_prefix": 218,
+        "lengths": [
+          218,
+          218
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "x44",
+      "source_row": 665,
+      "gold": "360",
+      "installed": {
+        "same_text": false,
+        "answers": [
+          "360",
+          "360"
+        ],
+        "common_prefix": 12,
+        "lengths": [
+          112,
+          104
+        ],
+        "correct": 2
+      },
+      "owner": {
+        "same_text": true,
+        "answers": [
+          "360",
+          "360"
+        ],
+        "common_prefix": 117,
+        "lengths": [
+          117,
+          117
+        ],
+        "correct": 2
+      }
+    },
+    {
+      "id": "x45",
+      "source_row": 713,
+      "gold": "576",
+      "installed": {
+        "same_text": false,
+        "answers": [
+          "576",
+          "576"
+        ],
+        "common_prefix": 34,
+        "lengths": [
+          126,
+          101
+        ],
+        "correct": 2
+      },
+      "owner": {
+        "same_text": true,
+        "answers": [
+          "576",
+          "576"
+        ],
+        "common_prefix": 146,
+        "lengths": [
+          146,
+          146
+        ],
+        "correct": 2
+      }
+    },
+    {
+      "id": "x46",
+      "source_row": 576,
+      "gold": "11232",
+      "installed": {
+        "same_text": false,
+        "answers": [
+          null,
+          null
+        ],
+        "common_prefix": 22,
+        "lengths": [
+          146,
+          189
+        ],
+        "correct": 0
+      },
+      "owner": {
+        "same_text": true,
+        "answers": [
+          null,
+          null
+        ],
+        "common_prefix": 140,
+        "lengths": [
+          140,
+          140
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": "x47",
+      "source_row": 169,
+      "gold": "120",
+      "installed": {
+        "same_text": true,
+        "answers": [
+          "120",
+          "120"
+        ],
+        "common_prefix": 109,
+        "lengths": [
+          109,
+          109
+        ],
+        "correct": 2
+      },
+      "owner": {
+        "same_text": true,
+        "answers": [
+          "120",
+          "120"
+        ],
+        "common_prefix": 109,
+        "lengths": [
+          109,
+          109
+        ],
+        "correct": 2
+      }
+    }
+  ]
+}

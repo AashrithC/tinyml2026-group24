@@ -1,0 +1,34 @@
+ninja_required_version = 1.3
+cxx = /orcd/software/core/001/spack/pkg/gcc/12.2.0/yt6vabm/bin/g++
+nvcc = /orcd/software/core/001/pkg/cuda/12.9.1/bin/nvcc
+
+cflags = -DTORCH_EXTENSION_NAME=qserve_writer_rebuilt -DTORCH_API_INCLUDE_EXTENSION_H -DPYBIND11_COMPILER_TYPE=\"_gcc\" -DPYBIND11_STDLIB=\"_libstdcpp\" -DPYBIND11_BUILD_ABI=\"_cxxabi1011\" -isystem /orcd/scratch/orcd/007/youngwoo/qserve-live-project/env/lib/python3.10/site-packages/torch/include -isystem /orcd/scratch/orcd/007/youngwoo/qserve-live-project/env/lib/python3.10/site-packages/torch/include/torch/csrc/api/include -isystem /orcd/scratch/orcd/007/youngwoo/qserve-live-project/env/lib/python3.10/site-packages/torch/include/TH -isystem /orcd/scratch/orcd/007/youngwoo/qserve-live-project/env/lib/python3.10/site-packages/torch/include/THC -isystem /orcd/software/core/001/pkg/cuda/12.9.1/include -isystem /orcd/scratch/orcd/007/youngwoo/qserve-live-project/env/include/python3.10 -D_GLIBCXX_USE_CXX11_ABI=0 -fPIC -std=c++17 -O3 -std=c++17 -DENABLE_BF16 -fvisibility=hidden
+post_cflags = 
+cuda_cflags = -ccbin /orcd/software/core/001/spack/pkg/gcc/12.2.0/yt6vabm/bin/gcc -DTORCH_EXTENSION_NAME=qserve_writer_rebuilt -DTORCH_API_INCLUDE_EXTENSION_H -DPYBIND11_COMPILER_TYPE=\"_gcc\" -DPYBIND11_STDLIB=\"_libstdcpp\" -DPYBIND11_BUILD_ABI=\"_cxxabi1011\" -isystem /orcd/scratch/orcd/007/youngwoo/qserve-live-project/env/lib/python3.10/site-packages/torch/include -isystem /orcd/scratch/orcd/007/youngwoo/qserve-live-project/env/lib/python3.10/site-packages/torch/include/torch/csrc/api/include -isystem /orcd/scratch/orcd/007/youngwoo/qserve-live-project/env/lib/python3.10/site-packages/torch/include/TH -isystem /orcd/scratch/orcd/007/youngwoo/qserve-live-project/env/lib/python3.10/site-packages/torch/include/THC -isystem /orcd/software/core/001/pkg/cuda/12.9.1/include -isystem /orcd/scratch/orcd/007/youngwoo/qserve-live-project/env/include/python3.10 -D_GLIBCXX_USE_CXX11_ABI=0 -D__CUDA_NO_HALF_OPERATORS__ -D__CUDA_NO_HALF_CONVERSIONS__ -D__CUDA_NO_BFLOAT16_CONVERSIONS__ -D__CUDA_NO_HALF2_OPERATORS__ --expt-relaxed-constexpr -gencode=arch=compute_89,code=sm_89 --compiler-options '-fPIC' -O2 -std=c++17 -DENABLE_BF16 --use_fast_math --expt-relaxed-constexpr --expt-extended-lambda --threads 2 -Xcompiler=-fvisibility=hidden -U__CUDA_NO_HALF_OPERATORS__ -U__CUDA_NO_HALF_CONVERSIONS__ -U__CUDA_NO_BFLOAT16_OPERATORS__ -U__CUDA_NO_BFLOAT16_CONVERSIONS__ -U__CUDA_NO_BFLOAT162_OPERATORS__ -U__CUDA_NO_BFLOAT162_CONVERSIONS__
+cuda_post_cflags = 
+cuda_dlink_post_cflags = 
+ldflags = -shared -Wl,-Bsymbolic -L/orcd/scratch/orcd/007/youngwoo/qserve-live-project/env/lib/python3.10/site-packages/torch/lib -lc10 -lc10_cuda -ltorch_cpu -ltorch_cuda -ltorch -ltorch_python -L/orcd/software/core/001/pkg/cuda/12.9.1/lib64 -lcudart
+
+rule compile
+  command = $cxx -MMD -MF $out.d $cflags -c $in -o $out $post_cflags
+  depfile = $out.d
+  deps = gcc
+
+rule cuda_compile
+  depfile = $out.d
+  deps = gcc
+  command = $nvcc --generate-dependencies-with-compile --dependency-output $out.d $cuda_cflags -c $in -o $out $cuda_post_cflags
+
+
+
+rule link
+  command = $cxx $in $ldflags -o $out
+
+build binding.o: compile /orcd/scratch/orcd/007/youngwoo/qserve-live-project/study03/writer-build/rebuilt/src/fused_attention_fine_grained/fine_grained_common/binding.cpp
+build update_kv_cache.cuda.o: cuda_compile /orcd/scratch/orcd/007/youngwoo/qserve-live-project/study03/writer-build/rebuilt/src/fused_attention_fine_grained/fine_grained_common/update_kv_cache.cu
+
+
+
+build qserve_writer_rebuilt.so: link binding.o update_kv_cache.cuda.o
+
+default qserve_writer_rebuilt.so

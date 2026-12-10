@@ -1,0 +1,16 @@
+n,left,right,first_I_id_difference,first_N_id_difference,matched_I_ids,matched_N_ids,matched_logit_vectors,first_logit_difference,passed
+513,stock0a,stock0b,,,16,8,4,,True
+513,stock3a,stock3b,,,16,8,4,,True
+513,stock0a,one,,,16,8,4,,True
+513,stock0a,consecutive,,,16,8,4,,True
+513,stock3a,interleaved,,,16,8,4,,True
+2049,stock0a,stock0b,,,16,8,4,,True
+2049,stock3a,stock3b,,,16,8,4,,True
+2049,stock0a,one,,,16,8,4,,True
+2049,stock0a,consecutive,,,16,8,4,,True
+2049,stock3a,interleaved,,,16,8,4,,True
+2304,stock0a,stock0b,,,16,8,4,,True
+2304,stock3a,stock3b,,,16,8,4,,True
+2304,stock0a,one,,,16,8,4,,True
+2304,stock0a,consecutive,,,16,8,4,,True
+2304,stock3a,interleaved,,,16,8,4,,True

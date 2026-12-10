@@ -1,0 +1,137 @@
+[
+  {
+    "fixture": "varied",
+    "arm": "owner",
+    "repeat": 1
+  },
+  {
+    "fixture": "periodic",
+    "arm": "installed",
+    "repeat": 1
+  },
+  {
+    "fixture": "periodic",
+    "arm": "rebuilt",
+    "repeat": 1
+  },
+  {
+    "fixture": "license",
+    "arm": "rebuilt",
+    "repeat": 1
+  },
+  {
+    "fixture": "varied",
+    "arm": "installed",
+    "repeat": 1
+  },
+  {
+    "fixture": "periodic",
+    "arm": "owner",
+    "repeat": 1
+  },
+  {
+    "fixture": "license",
+    "arm": "owner",
+    "repeat": 1
+  },
+  {
+    "fixture": "varied",
+    "arm": "rebuilt",
+    "repeat": 1
+  },
+  {
+    "fixture": "license",
+    "arm": "installed",
+    "repeat": 1
+  },
+  {
+    "fixture": "varied",
+    "arm": "rebuilt",
+    "repeat": 2
+  },
+  {
+    "fixture": "license",
+    "arm": "rebuilt",
+    "repeat": 2
+  },
+  {
+    "fixture": "license",
+    "arm": "installed",
+    "repeat": 2
+  },
+  {
+    "fixture": "periodic",
+    "arm": "owner",
+    "repeat": 2
+  },
+  {
+    "fixture": "varied",
+    "arm": "installed",
+    "repeat": 2
+  },
+  {
+    "fixture": "varied",
+    "arm": "owner",
+    "repeat": 2
+  },
+  {
+    "fixture": "license",
+    "arm": "owner",
+    "repeat": 2
+  },
+  {
+    "fixture": "periodic",
+    "arm": "installed",
+    "repeat": 2
+  },
+  {
+    "fixture": "periodic",
+    "arm": "rebuilt",
+    "repeat": 2
+  },
+  {
+    "fixture": "periodic",
+    "arm": "installed",
+    "repeat": 3
+  },
+  {
+    "fixture": "periodic",
+    "arm": "rebuilt",
+    "repeat": 3
+  },
+  {
+    "fixture": "varied",
+    "arm": "installed",
+    "repeat": 3
+  },
+  {
+    "fixture": "periodic",
+    "arm": "owner",
+    "repeat": 3
+  },
+  {
+    "fixture": "license",
+    "arm": "rebuilt",
+    "repeat": 3
+  },
+  {
+    "fixture": "varied",
+    "arm": "owner",
+    "repeat": 3
+  },
+  {
+    "fixture": "varied",
+    "arm": "rebuilt",
+    "repeat": 3
+  },
+  {
+    "fixture": "license",
+    "arm": "owner",
+    "repeat": 3
+  },
+  {
+    "fixture": "license",
+    "arm": "installed",
+    "repeat": 3
+  }
+]

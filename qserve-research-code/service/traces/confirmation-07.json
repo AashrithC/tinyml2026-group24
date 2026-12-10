@@ -1,0 +1,898 @@
+[
+  {
+    "id": "azure-7812",
+    "arrival_ms": 0,
+    "prompt_tokens": 2135,
+    "output_tokens": 75,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7813",
+    "arrival_ms": 134,
+    "prompt_tokens": 1185,
+    "output_tokens": 74,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7814",
+    "arrival_ms": 134,
+    "prompt_tokens": 4082,
+    "output_tokens": 35,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7815",
+    "arrival_ms": 236,
+    "prompt_tokens": 4082,
+    "output_tokens": 168,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7816",
+    "arrival_ms": 481,
+    "prompt_tokens": 396,
+    "output_tokens": 88,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7817",
+    "arrival_ms": 514,
+    "prompt_tokens": 1044,
+    "output_tokens": 393,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7818",
+    "arrival_ms": 514,
+    "prompt_tokens": 394,
+    "output_tokens": 109,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7819",
+    "arrival_ms": 605,
+    "prompt_tokens": 961,
+    "output_tokens": 399,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7820",
+    "arrival_ms": 726,
+    "prompt_tokens": 1044,
+    "output_tokens": 483,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7821",
+    "arrival_ms": 929,
+    "prompt_tokens": 4081,
+    "output_tokens": 47,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7822",
+    "arrival_ms": 977,
+    "prompt_tokens": 4088,
+    "output_tokens": 142,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7823",
+    "arrival_ms": 1162,
+    "prompt_tokens": 237,
+    "output_tokens": 14,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7824",
+    "arrival_ms": 1480,
+    "prompt_tokens": 4095,
+    "output_tokens": 42,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7825",
+    "arrival_ms": 1673,
+    "prompt_tokens": 2339,
+    "output_tokens": 39,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7826",
+    "arrival_ms": 1860,
+    "prompt_tokens": 1035,
+    "output_tokens": 386,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7827",
+    "arrival_ms": 1902,
+    "prompt_tokens": 411,
+    "output_tokens": 105,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7828",
+    "arrival_ms": 1949,
+    "prompt_tokens": 2142,
+    "output_tokens": 33,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7829",
+    "arrival_ms": 1976,
+    "prompt_tokens": 1047,
+    "output_tokens": 414,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7830",
+    "arrival_ms": 2142,
+    "prompt_tokens": 1103,
+    "output_tokens": 371,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7831",
+    "arrival_ms": 2211,
+    "prompt_tokens": 389,
+    "output_tokens": 46,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7832",
+    "arrival_ms": 2296,
+    "prompt_tokens": 1165,
+    "output_tokens": 442,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7833",
+    "arrival_ms": 2429,
+    "prompt_tokens": 418,
+    "output_tokens": 86,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7834",
+    "arrival_ms": 2445,
+    "prompt_tokens": 4089,
+    "output_tokens": 44,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7835",
+    "arrival_ms": 2497,
+    "prompt_tokens": 409,
+    "output_tokens": 135,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7836",
+    "arrival_ms": 2765,
+    "prompt_tokens": 4098,
+    "output_tokens": 38,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7837",
+    "arrival_ms": 2899,
+    "prompt_tokens": 4084,
+    "output_tokens": 63,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7838",
+    "arrival_ms": 3313,
+    "prompt_tokens": 2168,
+    "output_tokens": 66,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7839",
+    "arrival_ms": 3684,
+    "prompt_tokens": 181,
+    "output_tokens": 134,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7840",
+    "arrival_ms": 3700,
+    "prompt_tokens": 4092,
+    "output_tokens": 27,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7841",
+    "arrival_ms": 3757,
+    "prompt_tokens": 4076,
+    "output_tokens": 99,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7842",
+    "arrival_ms": 3858,
+    "prompt_tokens": 450,
+    "output_tokens": 83,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7843",
+    "arrival_ms": 4195,
+    "prompt_tokens": 4082,
+    "output_tokens": 26,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7844",
+    "arrival_ms": 4237,
+    "prompt_tokens": 409,
+    "output_tokens": 94,
+    "scored": true,
+    "eligible": true
+  },
+  {
+    "id": "azure-7845",
+    "arrival_ms": 4543,
+    "prompt_tokens": 1159,
+    "output_tokens": 398,
+    "scored": true,
+    "eligible": true
+  },
+  {
+    "id": "azure-7846",
+    "arrival_ms": 4642,
+    "prompt_tokens": 880,
+    "output_tokens": 413,
+    "scored": true,
+    "eligible": true
+  },
+  {
+    "id": "azure-7847",
+    "arrival_ms": 4818,
+    "prompt_tokens": 1114,
+    "output_tokens": 579,
+    "scored": true,
+    "eligible": true
+  },
+  {
+    "id": "azure-7848",
+    "arrival_ms": 4870,
+    "prompt_tokens": 4105,
+    "output_tokens": 46,
+    "scored": true,
+    "eligible": true
+  },
+  {
+    "id": "azure-7849",
+    "arrival_ms": 4950,
+    "prompt_tokens": 4139,
+    "output_tokens": 69,
+    "scored": true,
+    "eligible": true
+  },
+  {
+    "id": "azure-7850",
+    "arrival_ms": 5256,
+    "prompt_tokens": 1062,
+    "output_tokens": 460,
+    "scored": true,
+    "eligible": true
+  },
+  {
+    "id": "azure-7851",
+    "arrival_ms": 5501,
+    "prompt_tokens": 420,
+    "output_tokens": 117,
+    "scored": true,
+    "eligible": true
+  },
+  {
+    "id": "azure-7852",
+    "arrival_ms": 5532,
+    "prompt_tokens": 393,
+    "output_tokens": 68,
+    "scored": true,
+    "eligible": true
+  },
+  {
+    "id": "azure-7853",
+    "arrival_ms": 5618,
+    "prompt_tokens": 4076,
+    "output_tokens": 34,
+    "scored": true,
+    "eligible": true
+  },
+  {
+    "id": "azure-7854",
+    "arrival_ms": 6093,
+    "prompt_tokens": 400,
+    "output_tokens": 125,
+    "scored": true,
+    "eligible": true
+  },
+  {
+    "id": "azure-7855",
+    "arrival_ms": 6138,
+    "prompt_tokens": 393,
+    "output_tokens": 71,
+    "scored": true,
+    "eligible": true
+  },
+  {
+    "id": "azure-7856",
+    "arrival_ms": 6172,
+    "prompt_tokens": 407,
+    "output_tokens": 126,
+    "scored": true,
+    "eligible": true
+  },
+  {
+    "id": "azure-7857",
+    "arrival_ms": 6344,
+    "prompt_tokens": 386,
+    "output_tokens": 77,
+    "scored": true,
+    "eligible": true
+  },
+  {
+    "id": "azure-7858",
+    "arrival_ms": 6615,
+    "prompt_tokens": 2005,
+    "output_tokens": 131,
+    "scored": true,
+    "eligible": true
+  },
+  {
+    "id": "azure-7859",
+    "arrival_ms": 6891,
+    "prompt_tokens": 4097,
+    "output_tokens": 38,
+    "scored": true,
+    "eligible": true
+  },
+  {
+    "id": "azure-7860",
+    "arrival_ms": 6892,
+    "prompt_tokens": 181,
+    "output_tokens": 104,
+    "scored": true,
+    "eligible": true
+  },
+  {
+    "id": "azure-7861",
+    "arrival_ms": 7260,
+    "prompt_tokens": 2356,
+    "output_tokens": 85,
+    "scored": true,
+    "eligible": true
+  },
+  {
+    "id": "azure-7862",
+    "arrival_ms": 7378,
+    "prompt_tokens": 1067,
+    "output_tokens": 436,
+    "scored": true,
+    "eligible": true
+  },
+  {
+    "id": "azure-7863",
+    "arrival_ms": 7434,
+    "prompt_tokens": 1085,
+    "output_tokens": 540,
+    "scored": true,
+    "eligible": true
+  },
+  {
+    "id": "azure-7864",
+    "arrival_ms": 7772,
+    "prompt_tokens": 403,
+    "output_tokens": 65,
+    "scored": true,
+    "eligible": true
+  },
+  {
+    "id": "azure-7865",
+    "arrival_ms": 7867,
+    "prompt_tokens": 397,
+    "output_tokens": 89,
+    "scored": true,
+    "eligible": true
+  },
+  {
+    "id": "azure-7866",
+    "arrival_ms": 8048,
+    "prompt_tokens": 2669,
+    "output_tokens": 49,
+    "scored": true,
+    "eligible": true
+  },
+  {
+    "id": "azure-7867",
+    "arrival_ms": 8048,
+    "prompt_tokens": 1243,
+    "output_tokens": 373,
+    "scored": true,
+    "eligible": true
+  },
+  {
+    "id": "azure-7868",
+    "arrival_ms": 8108,
+    "prompt_tokens": 181,
+    "output_tokens": 157,
+    "scored": true,
+    "eligible": true
+  },
+  {
+    "id": "azure-7869",
+    "arrival_ms": 8272,
+    "prompt_tokens": 4158,
+    "output_tokens": 80,
+    "scored": true,
+    "eligible": true
+  },
+  {
+    "id": "azure-7870",
+    "arrival_ms": 8729,
+    "prompt_tokens": 408,
+    "output_tokens": 94,
+    "scored": true,
+    "eligible": true
+  },
+  {
+    "id": "azure-7871",
+    "arrival_ms": 8799,
+    "prompt_tokens": 1171,
+    "output_tokens": 414,
+    "scored": true,
+    "eligible": true
+  },
+  {
+    "id": "azure-7872",
+    "arrival_ms": 8825,
+    "prompt_tokens": 375,
+    "output_tokens": 82,
+    "scored": true,
+    "eligible": true
+  },
+  {
+    "id": "azure-7873",
+    "arrival_ms": 9014,
+    "prompt_tokens": 402,
+    "output_tokens": 119,
+    "scored": true,
+    "eligible": true
+  },
+  {
+    "id": "azure-7874",
+    "arrival_ms": 9286,
+    "prompt_tokens": 402,
+    "output_tokens": 98,
+    "scored": true,
+    "eligible": true
+  },
+  {
+    "id": "azure-7875",
+    "arrival_ms": 9307,
+    "prompt_tokens": 4075,
+    "output_tokens": 109,
+    "scored": true,
+    "eligible": true
+  },
+  {
+    "id": "azure-7876",
+    "arrival_ms": 9371,
+    "prompt_tokens": 373,
+    "output_tokens": 80,
+    "scored": true,
+    "eligible": true
+  },
+  {
+    "id": "azure-7877",
+    "arrival_ms": 9775,
+    "prompt_tokens": 403,
+    "output_tokens": 103,
+    "scored": true,
+    "eligible": true
+  },
+  {
+    "id": "azure-7878",
+    "arrival_ms": 9830,
+    "prompt_tokens": 4161,
+    "output_tokens": 53,
+    "scored": true,
+    "eligible": true
+  },
+  {
+    "id": "azure-7879",
+    "arrival_ms": 9929,
+    "prompt_tokens": 411,
+    "output_tokens": 163,
+    "scored": true,
+    "eligible": true
+  },
+  {
+    "id": "azure-7880",
+    "arrival_ms": 9939,
+    "prompt_tokens": 403,
+    "output_tokens": 79,
+    "scored": true,
+    "eligible": true
+  },
+  {
+    "id": "azure-7881",
+    "arrival_ms": 10070,
+    "prompt_tokens": 374,
+    "output_tokens": 75,
+    "scored": true,
+    "eligible": true
+  },
+  {
+    "id": "azure-7882",
+    "arrival_ms": 10146,
+    "prompt_tokens": 1881,
+    "output_tokens": 115,
+    "scored": true,
+    "eligible": true
+  },
+  {
+    "id": "azure-7883",
+    "arrival_ms": 10266,
+    "prompt_tokens": 4092,
+    "output_tokens": 30,
+    "scored": true,
+    "eligible": true
+  },
+  {
+    "id": "azure-7884",
+    "arrival_ms": 10371,
+    "prompt_tokens": 379,
+    "output_tokens": 92,
+    "scored": true,
+    "eligible": true
+  },
+  {
+    "id": "azure-7885",
+    "arrival_ms": 10376,
+    "prompt_tokens": 373,
+    "output_tokens": 58,
+    "scored": true,
+    "eligible": true
+  },
+  {
+    "id": "azure-7886",
+    "arrival_ms": 10512,
+    "prompt_tokens": 396,
+    "output_tokens": 102,
+    "scored": true,
+    "eligible": true
+  },
+  {
+    "id": "azure-7887",
+    "arrival_ms": 10552,
+    "prompt_tokens": 390,
+    "output_tokens": 78,
+    "scored": true,
+    "eligible": true
+  },
+  {
+    "id": "azure-7888",
+    "arrival_ms": 10689,
+    "prompt_tokens": 4080,
+    "output_tokens": 73,
+    "scored": true,
+    "eligible": true
+  },
+  {
+    "id": "azure-7889",
+    "arrival_ms": 10717,
+    "prompt_tokens": 1182,
+    "output_tokens": 477,
+    "scored": true,
+    "eligible": true
+  },
+  {
+    "id": "azure-7890",
+    "arrival_ms": 10764,
+    "prompt_tokens": 392,
+    "output_tokens": 88,
+    "scored": true,
+    "eligible": true
+  },
+  {
+    "id": "azure-7891",
+    "arrival_ms": 10765,
+    "prompt_tokens": 4076,
+    "output_tokens": 58,
+    "scored": true,
+    "eligible": true
+  },
+  {
+    "id": "azure-7892",
+    "arrival_ms": 10904,
+    "prompt_tokens": 4153,
+    "output_tokens": 206,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7893",
+    "arrival_ms": 11090,
+    "prompt_tokens": 3534,
+    "output_tokens": 45,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7894",
+    "arrival_ms": 11617,
+    "prompt_tokens": 1315,
+    "output_tokens": 184,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7895",
+    "arrival_ms": 11639,
+    "prompt_tokens": 411,
+    "output_tokens": 100,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7896",
+    "arrival_ms": 11690,
+    "prompt_tokens": 415,
+    "output_tokens": 191,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7897",
+    "arrival_ms": 11842,
+    "prompt_tokens": 379,
+    "output_tokens": 105,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7898",
+    "arrival_ms": 11888,
+    "prompt_tokens": 203,
+    "output_tokens": 217,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7899",
+    "arrival_ms": 11989,
+    "prompt_tokens": 1164,
+    "output_tokens": 477,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7900",
+    "arrival_ms": 12050,
+    "prompt_tokens": 394,
+    "output_tokens": 66,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7901",
+    "arrival_ms": 12307,
+    "prompt_tokens": 4078,
+    "output_tokens": 56,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7902",
+    "arrival_ms": 12365,
+    "prompt_tokens": 2605,
+    "output_tokens": 57,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7903",
+    "arrival_ms": 12516,
+    "prompt_tokens": 413,
+    "output_tokens": 93,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7904",
+    "arrival_ms": 12853,
+    "prompt_tokens": 1194,
+    "output_tokens": 428,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7905",
+    "arrival_ms": 12858,
+    "prompt_tokens": 392,
+    "output_tokens": 85,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7906",
+    "arrival_ms": 12917,
+    "prompt_tokens": 4115,
+    "output_tokens": 65,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7907",
+    "arrival_ms": 12979,
+    "prompt_tokens": 2002,
+    "output_tokens": 113,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7908",
+    "arrival_ms": 13051,
+    "prompt_tokens": 4073,
+    "output_tokens": 27,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7909",
+    "arrival_ms": 13136,
+    "prompt_tokens": 961,
+    "output_tokens": 433,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7910",
+    "arrival_ms": 13211,
+    "prompt_tokens": 1170,
+    "output_tokens": 599,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7911",
+    "arrival_ms": 13231,
+    "prompt_tokens": 1067,
+    "output_tokens": 427,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7912",
+    "arrival_ms": 13233,
+    "prompt_tokens": 4078,
+    "output_tokens": 76,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7913",
+    "arrival_ms": 13275,
+    "prompt_tokens": 2615,
+    "output_tokens": 80,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7914",
+    "arrival_ms": 13454,
+    "prompt_tokens": 1332,
+    "output_tokens": 79,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7915",
+    "arrival_ms": 13521,
+    "prompt_tokens": 407,
+    "output_tokens": 94,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7916",
+    "arrival_ms": 13665,
+    "prompt_tokens": 1164,
+    "output_tokens": 379,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7917",
+    "arrival_ms": 13769,
+    "prompt_tokens": 5244,
+    "output_tokens": 47,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7918",
+    "arrival_ms": 14009,
+    "prompt_tokens": 1849,
+    "output_tokens": 99,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7919",
+    "arrival_ms": 14094,
+    "prompt_tokens": 1976,
+    "output_tokens": 67,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7920",
+    "arrival_ms": 14161,
+    "prompt_tokens": 1134,
+    "output_tokens": 394,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7921",
+    "arrival_ms": 14174,
+    "prompt_tokens": 1352,
+    "output_tokens": 180,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7922",
+    "arrival_ms": 14493,
+    "prompt_tokens": 459,
+    "output_tokens": 98,
+    "scored": false,
+    "eligible": true
+  },
+  {
+    "id": "azure-7923",
+    "arrival_ms": 14595,
+    "prompt_tokens": 414,
+    "output_tokens": 85,
+    "scored": false,
+    "eligible": true
+  }
+]

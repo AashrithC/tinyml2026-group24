@@ -1,0 +1,100 @@
+{
+  "calendar_sha256": "a49a7b75fb19236c48e1673887db19196b1b95ab8f43c47daa6ce02c6eb83250",
+  "confirmation_repeat_1": {
+    "native": {
+      "blocks": 12,
+      "scored": 576,
+      "mean_excess_ms": 1396.940993175347,
+      "mean_first_ms": 324.2388059270833,
+      "blocks_interleaved_less_pause_and_later_first": 12
+    },
+    "whole": {
+      "blocks": 12,
+      "scored": 576,
+      "mean_excess_ms": 810.7030927708333,
+      "mean_first_ms": 368.8239353263889,
+      "blocks_interleaved_less_pause_and_later_first": 12
+    },
+    "consecutive": {
+      "blocks": 12,
+      "scored": 576,
+      "mean_excess_ms": 815.5599550381944,
+      "mean_first_ms": 372.2075038350694,
+      "blocks_interleaved_less_pause_and_later_first": 12
+    },
+    "interleaved": {
+      "blocks": 12,
+      "scored": 576,
+      "mean_excess_ms": 76.37822151736111,
+      "mean_first_ms": 491.0706763159722
+    }
+  },
+  "transfer_interleaved": {
+    "scored": 144,
+    "over_budget_worst_gaps": 141,
+    "affected_by_over_budget_segment_in_worst_gap": 28,
+    "distinct_segment_calls": 2,
+    "shared_steps": [
+      {
+        "run": "service-w02-interleaved-r1",
+        "step_zero_based": 277,
+        "block": "w02",
+        "held": "azure-1502",
+        "prompt_tokens": 7930,
+        "span": [
+          24,
+          32
+        ],
+        "kind": "prefill_end",
+        "call_ms": 131.795574,
+        "scored_streams": [
+          "azure-1490",
+          "azure-1491",
+          "azure-1492",
+          "azure-1493",
+          "azure-1494",
+          "azure-1495",
+          "azure-1496",
+          "azure-1497",
+          "azure-1498",
+          "azure-1499",
+          "azure-1500",
+          "azure-1501"
+        ],
+        "affected_count": 12
+      },
+      {
+        "run": "service-w14-interleaved-r1",
+        "step_zero_based": 944,
+        "block": "w14",
+        "held": "azure-16075",
+        "prompt_tokens": 7096,
+        "span": [
+          24,
+          32
+        ],
+        "kind": "prefill_end",
+        "call_ms": 115.333851,
+        "scored_streams": [
+          "azure-16014",
+          "azure-16025",
+          "azure-16027",
+          "azure-16033",
+          "azure-16036",
+          "azure-16038",
+          "azure-16040",
+          "azure-16042",
+          "azure-16044",
+          "azure-16046",
+          "azure-16053",
+          "azure-16055",
+          "azure-16057",
+          "azure-16058",
+          "azure-16059",
+          "azure-16061"
+        ],
+        "affected_count": 16
+      }
+    ]
+  }
+}

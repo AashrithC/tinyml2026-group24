@@ -1,0 +1,156 @@
+stage,block,repeat,stratum,offered,whole_qualified,interleaved_qualified,rescues,losses,directly_served
+development,calibration-09,1,all,48,0,0,0,0,48
+development,calibration-09,1,short prompt,37,0,0,0,0,37
+development,calibration-09,1,long prompt,11,0,0,0,0,11
+development,calibration-09,1,output <=129,36,0,0,0,0,36
+development,calibration-09,1,output >129,12,0,0,0,0,12
+development,calibration-05,1,all,48,0,0,0,0,42
+development,calibration-05,1,short prompt,40,0,0,0,0,37
+development,calibration-05,1,long prompt,8,0,0,0,0,5
+development,calibration-05,1,output <=129,22,0,0,0,0,16
+development,calibration-05,1,output >129,26,0,0,0,0,26
+development,calibration-13,1,all,48,0,1,1,0,45
+development,calibration-13,1,short prompt,32,0,0,0,0,31
+development,calibration-13,1,long prompt,16,0,1,1,0,14
+development,calibration-13,1,output <=129,32,0,1,1,0,29
+development,calibration-13,1,output >129,16,0,0,0,0,16
+development,calibration-01,1,all,48,0,0,0,0,42
+development,calibration-01,1,short prompt,43,0,0,0,0,39
+development,calibration-01,1,long prompt,5,0,0,0,0,3
+development,calibration-01,1,output <=129,20,0,0,0,0,15
+development,calibration-01,1,output >129,28,0,0,0,0,27
+confirmation,confirmation-04,1,all,48,2,2,0,0,33
+confirmation,confirmation-04,1,short prompt,46,2,2,0,0,32
+confirmation,confirmation-04,1,long prompt,2,0,0,0,0,1
+confirmation,confirmation-04,1,output <=129,13,1,1,0,0,3
+confirmation,confirmation-04,1,output >129,35,1,1,0,0,30
+confirmation,confirmation-03,1,all,48,0,0,0,0,48
+confirmation,confirmation-03,1,short prompt,31,0,0,0,0,31
+confirmation,confirmation-03,1,long prompt,17,0,0,0,0,17
+confirmation,confirmation-03,1,output <=129,25,0,0,0,0,25
+confirmation,confirmation-03,1,output >129,23,0,0,0,0,23
+confirmation,confirmation-10,1,all,48,0,1,1,0,47
+confirmation,confirmation-10,1,short prompt,33,0,0,0,0,33
+confirmation,confirmation-10,1,long prompt,15,0,1,1,0,14
+confirmation,confirmation-10,1,output <=129,37,0,1,1,0,36
+confirmation,confirmation-10,1,output >129,11,0,0,0,0,11
+confirmation,confirmation-16,1,all,48,6,2,0,4,6
+confirmation,confirmation-16,1,short prompt,46,6,2,0,4,5
+confirmation,confirmation-16,1,long prompt,2,0,0,0,0,1
+confirmation,confirmation-16,1,output <=129,11,3,2,0,1,0
+confirmation,confirmation-16,1,output >129,37,3,0,0,3,6
+confirmation,confirmation-07,1,all,48,0,0,0,0,48
+confirmation,confirmation-07,1,short prompt,34,0,0,0,0,34
+confirmation,confirmation-07,1,long prompt,14,0,0,0,0,14
+confirmation,confirmation-07,1,output <=129,36,0,0,0,0,36
+confirmation,confirmation-07,1,output >129,12,0,0,0,0,12
+confirmation,confirmation-08,1,all,48,0,0,0,0,48
+confirmation,confirmation-08,1,short prompt,29,0,0,0,0,29
+confirmation,confirmation-08,1,long prompt,19,0,0,0,0,19
+confirmation,confirmation-08,1,output <=129,33,0,0,0,0,33
+confirmation,confirmation-08,1,output >129,15,0,0,0,0,15
+confirmation,confirmation-02,1,all,48,4,3,0,1,31
+confirmation,confirmation-02,1,short prompt,44,3,2,0,1,29
+confirmation,confirmation-02,1,long prompt,4,1,1,0,0,2
+confirmation,confirmation-02,1,output <=129,19,4,3,0,1,5
+confirmation,confirmation-02,1,output >129,29,0,0,0,0,26
+confirmation,confirmation-14,1,all,48,0,0,0,0,44
+confirmation,confirmation-14,1,short prompt,40,0,0,0,0,38
+confirmation,confirmation-14,1,long prompt,8,0,0,0,0,6
+confirmation,confirmation-14,1,output <=129,22,0,0,0,0,18
+confirmation,confirmation-14,1,output >129,26,0,0,0,0,26
+confirmation,confirmation-11,1,all,48,0,2,2,0,37
+confirmation,confirmation-11,1,short prompt,42,0,2,2,0,32
+confirmation,confirmation-11,1,long prompt,6,0,0,0,0,5
+confirmation,confirmation-11,1,output <=129,32,0,2,2,0,22
+confirmation,confirmation-11,1,output >129,16,0,0,0,0,15
+confirmation,confirmation-12,1,all,48,2,2,0,0,35
+confirmation,confirmation-12,1,short prompt,44,2,2,0,0,32
+confirmation,confirmation-12,1,long prompt,4,0,0,0,0,3
+confirmation,confirmation-12,1,output <=129,22,2,2,0,0,10
+confirmation,confirmation-12,1,output >129,26,0,0,0,0,25
+confirmation,confirmation-06,1,all,48,2,3,2,1,45
+confirmation,confirmation-06,1,short prompt,36,1,1,0,0,34
+confirmation,confirmation-06,1,long prompt,12,1,2,2,1,11
+confirmation,confirmation-06,1,output <=129,24,2,3,2,1,21
+confirmation,confirmation-06,1,output >129,24,0,0,0,0,24
+confirmation,confirmation-15,1,all,48,5,6,1,0,18
+confirmation,confirmation-15,1,short prompt,44,5,6,1,0,17
+confirmation,confirmation-15,1,long prompt,4,0,0,0,0,1
+confirmation,confirmation-15,1,output <=129,18,5,6,1,0,2
+confirmation,confirmation-15,1,output >129,30,0,0,0,0,16
+confirmation,confirmation-16,2,all,48,2,2,0,0,6
+confirmation,confirmation-16,2,short prompt,46,2,2,0,0,5
+confirmation,confirmation-16,2,long prompt,2,0,0,0,0,1
+confirmation,confirmation-16,2,output <=129,11,2,2,0,0,0
+confirmation,confirmation-16,2,output >129,37,0,0,0,0,6
+confirmation,confirmation-02,2,all,48,4,3,0,1,31
+confirmation,confirmation-02,2,short prompt,44,3,2,0,1,29
+confirmation,confirmation-02,2,long prompt,4,1,1,0,0,2
+confirmation,confirmation-02,2,output <=129,19,4,3,0,1,5
+confirmation,confirmation-02,2,output >129,29,0,0,0,0,26
+confirmation,confirmation-15,2,all,48,5,5,0,0,18
+confirmation,confirmation-15,2,short prompt,44,5,5,0,0,17
+confirmation,confirmation-15,2,long prompt,4,0,0,0,0,1
+confirmation,confirmation-15,2,output <=129,18,5,5,0,0,2
+confirmation,confirmation-15,2,output >129,30,0,0,0,0,16
+confirmation,confirmation-06,2,all,48,2,3,2,1,45
+confirmation,confirmation-06,2,short prompt,36,1,1,0,0,34
+confirmation,confirmation-06,2,long prompt,12,1,2,2,1,11
+confirmation,confirmation-06,2,output <=129,24,2,3,2,1,21
+confirmation,confirmation-06,2,output >129,24,0,0,0,0,24
+confirmation,confirmation-12,2,all,48,2,2,0,0,35
+confirmation,confirmation-12,2,short prompt,44,2,2,0,0,32
+confirmation,confirmation-12,2,long prompt,4,0,0,0,0,3
+confirmation,confirmation-12,2,output <=129,22,2,2,0,0,10
+confirmation,confirmation-12,2,output >129,26,0,0,0,0,25
+confirmation,confirmation-07,2,all,48,0,0,0,0,48
+confirmation,confirmation-07,2,short prompt,34,0,0,0,0,34
+confirmation,confirmation-07,2,long prompt,14,0,0,0,0,14
+confirmation,confirmation-07,2,output <=129,36,0,0,0,0,36
+confirmation,confirmation-07,2,output >129,12,0,0,0,0,12
+confirmation,confirmation-14,2,all,48,0,0,0,0,44
+confirmation,confirmation-14,2,short prompt,40,0,0,0,0,38
+confirmation,confirmation-14,2,long prompt,8,0,0,0,0,6
+confirmation,confirmation-14,2,output <=129,22,0,0,0,0,18
+confirmation,confirmation-14,2,output >129,26,0,0,0,0,26
+confirmation,confirmation-11,2,all,48,0,2,2,0,37
+confirmation,confirmation-11,2,short prompt,42,0,2,2,0,32
+confirmation,confirmation-11,2,long prompt,6,0,0,0,0,5
+confirmation,confirmation-11,2,output <=129,32,0,2,2,0,22
+confirmation,confirmation-11,2,output >129,16,0,0,0,0,15
+confirmation,confirmation-04,2,all,48,2,2,0,0,33
+confirmation,confirmation-04,2,short prompt,46,2,2,0,0,32
+confirmation,confirmation-04,2,long prompt,2,0,0,0,0,1
+confirmation,confirmation-04,2,output <=129,13,1,1,0,0,3
+confirmation,confirmation-04,2,output >129,35,1,1,0,0,30
+confirmation,confirmation-03,2,all,48,0,0,0,0,48
+confirmation,confirmation-03,2,short prompt,31,0,0,0,0,31
+confirmation,confirmation-03,2,long prompt,17,0,0,0,0,17
+confirmation,confirmation-03,2,output <=129,25,0,0,0,0,25
+confirmation,confirmation-03,2,output >129,23,0,0,0,0,23
+confirmation,confirmation-08,2,all,48,0,0,0,0,48
+confirmation,confirmation-08,2,short prompt,29,0,0,0,0,29
+confirmation,confirmation-08,2,long prompt,19,0,0,0,0,19
+confirmation,confirmation-08,2,output <=129,33,0,0,0,0,33
+confirmation,confirmation-08,2,output >129,15,0,0,0,0,15
+confirmation,confirmation-10,2,all,48,0,1,1,0,47
+confirmation,confirmation-10,2,short prompt,33,0,0,0,0,33
+confirmation,confirmation-10,2,long prompt,15,0,1,1,0,14
+confirmation,confirmation-10,2,output <=129,37,0,1,1,0,36
+confirmation,confirmation-10,2,output >129,11,0,0,0,0,11
+transfer,w08,1,all,48,2,2,0,0,46
+transfer,w08,1,short prompt,34,1,1,0,0,33
+transfer,w08,1,long prompt,14,1,1,0,0,13
+transfer,w08,1,output <=129,34,2,2,0,0,32
+transfer,w08,1,output >129,14,0,0,0,0,14
+transfer,w02,1,all,48,0,0,0,0,40
+transfer,w02,1,short prompt,43,0,0,0,0,36
+transfer,w02,1,long prompt,5,0,0,0,0,4
+transfer,w02,1,output <=129,15,0,0,0,0,9
+transfer,w02,1,output >129,33,0,0,0,0,31
+transfer,w14,1,all,48,0,1,1,0,42
+transfer,w14,1,short prompt,41,0,1,1,0,37
+transfer,w14,1,long prompt,7,0,0,0,0,5
+transfer,w14,1,output <=129,27,0,1,1,0,21
+transfer,w14,1,output >129,21,0,0,0,0,21

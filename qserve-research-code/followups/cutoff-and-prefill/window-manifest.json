@@ -1,0 +1,110 @@
+[
+  {
+    "stage": "calibration",
+    "block": "calibration-01",
+    "first": "azure-550",
+    "last": "azure-661",
+    "scored": 48,
+    "eligible_in_new_band": 46,
+    "arrival_span_ms": 19178
+  },
+  {
+    "stage": "calibration",
+    "block": "calibration-05",
+    "first": "azure-5391",
+    "last": "azure-5502",
+    "scored": 48,
+    "eligible_in_new_band": 38,
+    "arrival_span_ms": 20362
+  },
+  {
+    "stage": "calibration",
+    "block": "calibration-09",
+    "first": "azure-10233",
+    "last": "azure-10344",
+    "scored": 48,
+    "eligible_in_new_band": 20,
+    "arrival_span_ms": 14968
+  },
+  {
+    "stage": "calibration",
+    "block": "calibration-13",
+    "first": "azure-15074",
+    "last": "azure-15185",
+    "scored": 48,
+    "eligible_in_new_band": 35,
+    "arrival_span_ms": 26256
+  },
+  {
+    "stage": "fresh",
+    "block": "fresh-01",
+    "first": "azure-1155",
+    "last": "azure-1266",
+    "scored": 48,
+    "eligible_in_new_band": 45,
+    "arrival_span_ms": 20334
+  },
+  {
+    "stage": "fresh",
+    "block": "fresh-02",
+    "first": "azure-3575",
+    "last": "azure-3686",
+    "scored": 48,
+    "eligible_in_new_band": 49,
+    "arrival_span_ms": 19618
+  },
+  {
+    "stage": "fresh",
+    "block": "fresh-03",
+    "first": "azure-5996",
+    "last": "azure-6107",
+    "scored": 48,
+    "eligible_in_new_band": 35,
+    "arrival_span_ms": 22620
+  },
+  {
+    "stage": "fresh",
+    "block": "fresh-04",
+    "first": "azure-8417",
+    "last": "azure-8528",
+    "scored": 48,
+    "eligible_in_new_band": 30,
+    "arrival_span_ms": 13863
+  },
+  {
+    "stage": "fresh",
+    "block": "fresh-05",
+    "first": "azure-10838",
+    "last": "azure-10949",
+    "scored": 48,
+    "eligible_in_new_band": 18,
+    "arrival_span_ms": 12753
+  },
+  {
+    "stage": "fresh",
+    "block": "fresh-06",
+    "first": "azure-13258",
+    "last": "azure-13369",
+    "scored": 48,
+    "eligible_in_new_band": 33,
+    "arrival_span_ms": 20953
+  },
+  {
+    "stage": "fresh",
+    "block": "fresh-07",
+    "first": "azure-15679",
+    "last": "azure-15790",
+    "scored": 48,
+    "eligible_in_new_band": 36,
+    "arrival_span_ms": 21613
+  },
+  {
+    "stage": "fresh",
+    "block": "fresh-08",
+    "first": "azure-18100",
+    "last": "azure-18211",
+    "scored": 48,
+    "eligible_in_new_band": 71,
+    "arrival_span_ms": 25603
+  }
+]

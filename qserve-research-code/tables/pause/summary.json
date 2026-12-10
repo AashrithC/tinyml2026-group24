@@ -1,0 +1,81 @@
+{
+  "development": {
+    "whole_excess_ms": 767.7546629684175,
+    "interleaved_excess_ms": 136.97822436114805,
+    "delta_excess_ms": -630.7764386072695,
+    "whole_first_ms": 206.84047949235372,
+    "interleaved_first_ms": 313.31819131360817,
+    "delta_first_ms": 106.47771182125443,
+    "blocks": 4,
+    "counts_by_repeat": {
+      "1": {
+        "supported": 191,
+        "undefined": 1,
+        "less_pause": 180,
+        "same_pause": 0,
+        "more_pause": 11,
+        "whole_zero": 0,
+        "interleaved_zero": 1,
+        "less_pause_slower_first": 141
+      }
+    }
+  },
+  "confirmation": {
+    "whole_excess_ms": 809.2432770190971,
+    "interleaved_excess_ms": 76.4672522204861,
+    "delta_excess_ms": -732.7760247986112,
+    "whole_first_ms": 368.66148082986115,
+    "interleaved_first_ms": 491.00718842534724,
+    "delta_first_ms": 122.34570759548612,
+    "blocks": 12,
+    "counts_by_repeat": {
+      "1": {
+        "supported": 576,
+        "undefined": 0,
+        "less_pause": 486,
+        "same_pause": 15,
+        "more_pause": 75,
+        "whole_zero": 21,
+        "interleaved_zero": 25,
+        "less_pause_slower_first": 385
+      },
+      "2": {
+        "supported": 576,
+        "undefined": 0,
+        "less_pause": 487,
+        "same_pause": 15,
+        "more_pause": 74,
+        "whole_zero": 17,
+        "interleaved_zero": 24,
+        "less_pause_slower_first": 378
+      }
+    },
+    "delta_excess_bootstrap_95_ms": [
+      -1212.7695520954862,
+      -322.06560592621526
+    ],
+    "delta_excess_omit_lowest_ms": -572.4477168948864,
+    "omitted_block": "confirmation-08"
+  },
+  "transfer": {
+    "whole_excess_ms": 824.3398716388889,
+    "interleaved_excess_ms": 138.99702353472222,
+    "delta_excess_ms": -685.3428481041667,
+    "whole_first_ms": 228.58460216666666,
+    "interleaved_first_ms": 305.77828978472223,
+    "delta_first_ms": 77.19368761805556,
+    "blocks": 3,
+    "counts_by_repeat": {
+      "1": {
+        "supported": 144,
+        "undefined": 0,
+        "less_pause": 136,
+        "same_pause": 2,
+        "more_pause": 6,
+        "whole_zero": 2,
+        "interleaved_zero": 3,
+        "less_pause_slower_first": 116
+      }
+    }
+  }
+}

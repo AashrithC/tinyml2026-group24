@@ -1,0 +1,20 @@
+2026-11-30T21:22:29-05:00
+writer-study-source.zip: OK
+layers/analyze.py: OK
+layers/continue_prompt.py: OK
+layers/plan.json: OK
+layers/run.py: OK
+src/export_evidence.py: OK
+src/identity.py: OK
+src/replay.py: OK
+writer/audit.py: OK
+writer/build-inputs.sha256: OK
+writer/build.py: OK
+writer/build.sh: OK
+writer/collision.py: OK
+writer/job.sh: OK
+writer/license.txt: OK
+writer/plan.json: OK
+writer/probe.py: OK
+writer/protocol.md: OK
+31136776

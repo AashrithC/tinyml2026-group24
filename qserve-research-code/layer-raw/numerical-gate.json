@@ -1,0 +1,185 @@
+{
+  "passed": false,
+  "comparisons": [
+    {
+      "n": 513,
+      "left": "stock0a",
+      "right": "stock0b",
+      "both_id_sequences_equal": false,
+      "logit_vectors_equal": [
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "n": 513,
+      "left": "stock3a",
+      "right": "stock3b",
+      "both_id_sequences_equal": false,
+      "logit_vectors_equal": [
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "n": 513,
+      "left": "stock0a",
+      "right": "one",
+      "both_id_sequences_equal": false,
+      "logit_vectors_equal": [
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "n": 513,
+      "left": "stock0a",
+      "right": "consecutive",
+      "both_id_sequences_equal": false,
+      "logit_vectors_equal": [
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "n": 513,
+      "left": "stock3a",
+      "right": "interleaved",
+      "both_id_sequences_equal": false,
+      "logit_vectors_equal": [
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "n": 2049,
+      "left": "stock0a",
+      "right": "stock0b",
+      "both_id_sequences_equal": false,
+      "logit_vectors_equal": [
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "n": 2049,
+      "left": "stock3a",
+      "right": "stock3b",
+      "both_id_sequences_equal": false,
+      "logit_vectors_equal": [
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "n": 2049,
+      "left": "stock0a",
+      "right": "one",
+      "both_id_sequences_equal": false,
+      "logit_vectors_equal": [
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "n": 2049,
+      "left": "stock0a",
+      "right": "consecutive",
+      "both_id_sequences_equal": false,
+      "logit_vectors_equal": [
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "n": 2049,
+      "left": "stock3a",
+      "right": "interleaved",
+      "both_id_sequences_equal": false,
+      "logit_vectors_equal": [
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "n": 2304,
+      "left": "stock0a",
+      "right": "stock0b",
+      "both_id_sequences_equal": true,
+      "logit_vectors_equal": [
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "n": 2304,
+      "left": "stock3a",
+      "right": "stock3b",
+      "both_id_sequences_equal": true,
+      "logit_vectors_equal": [
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "n": 2304,
+      "left": "stock0a",
+      "right": "one",
+      "both_id_sequences_equal": true,
+      "logit_vectors_equal": [
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "n": 2304,
+      "left": "stock0a",
+      "right": "consecutive",
+      "both_id_sequences_equal": true,
+      "logit_vectors_equal": [
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "n": 2304,
+      "left": "stock3a",
+      "right": "interleaved",
+      "both_id_sequences_equal": true,
+      "logit_vectors_equal": [
+        true,
+        false,
+        false,
+        false
+      ]
+    }
+  ]
+}

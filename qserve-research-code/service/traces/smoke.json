@@ -1,0 +1,26 @@
+[
+  {
+    "id": "I",
+    "prompt_tokens": 128,
+    "output_tokens": 30,
+    "arrival_ms": 0,
+    "eligible": true,
+    "scored": true
+  },
+  {
+    "id": "N",
+    "prompt_tokens": 2304,
+    "output_tokens": 8,
+    "arrival_ms": 48,
+    "eligible": true,
+    "scored": true
+  },
+  {
+    "id": "Q",
+    "prompt_tokens": 256,
+    "output_tokens": 4,
+    "arrival_ms": 89,
+    "eligible": true,
+    "scored": true
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "paired_blocks": 12,
+  "unique_scored_offers": 576,
+  "mean_difference": 0.0026041666666666665,
+  "bootstrap_95": [
+    -0.008680555555555556,
+    0.013888888888888888
+  ],
+  "omit_best": -0.0009469696969696968,
+  "completion_rate_ratio": 0.994942437915743,
+  "rescues_per_repeat": [
+    6,
+    5
+  ],
+  "losses_per_repeat": [
+    6,
+    2
+  ],
+  "practical": false
+}

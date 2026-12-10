@@ -1,0 +1,5 @@
+arm,field,units,affected_fields,median_absolute_error,max_absolute_error
+installed,scale,percent of expected scale,386,1.6788321167883211,34.60282916213275
+installed,zero,code units,378,0.171875,3.6640625
+rebuilt,scale,percent of expected scale,392,1.9521532248070899,34.60282916213275
+rebuilt,zero,code units,396,0.1796875,3.6640625

@@ -1,0 +1,903 @@
+{
+  "prompt_tokens": [
+    63,
+    142
+  ],
+  "unique_prompts": 48,
+  "all_pairs": {
+    "pairs": 96,
+    "installed_ms": 11.8752765,
+    "patched_ms": 11.7028045,
+    "paired_delta_ms": -0.13331249999999972,
+    "paired_delta_pct": -1.1074630884579661
+  },
+  "omit_first_pair_per_process": {
+    "pairs": 94,
+    "installed_ms": 11.8665565,
+    "patched_ms": 11.6980605,
+    "paired_delta_ms": -0.13033349999999988,
+    "paired_delta_pct": -1.0930291429797345
+  },
+  "by_repeat": {
+    "1": {
+      "pairs": 48,
+      "installed_ms": 11.823114,
+      "patched_ms": 11.6904015,
+      "paired_delta_ms": -0.12444400000000044,
+      "paired_delta_pct": -1.0460696484129395
+    },
+    "2": {
+      "pairs": 48,
+      "installed_ms": 11.898688499999999,
+      "patched_ms": 11.747106500000001,
+      "paired_delta_ms": -0.14657600000000048,
+      "paired_delta_pct": -1.2037889553072112
+    }
+  },
+  "observations": [
+    {
+      "item": "x00",
+      "repeat": 1,
+      "prompt_tokens": 82,
+      "first_pair": false,
+      "patched_ran_first": true,
+      "installed_ms": 11.641565,
+      "patched_ms": 11.521807
+    },
+    {
+      "item": "x00",
+      "repeat": 2,
+      "prompt_tokens": 82,
+      "first_pair": false,
+      "patched_ran_first": false,
+      "installed_ms": 11.891748,
+      "patched_ms": 11.634481
+    },
+    {
+      "item": "x01",
+      "repeat": 1,
+      "prompt_tokens": 92,
+      "first_pair": false,
+      "patched_ran_first": false,
+      "installed_ms": 11.903014,
+      "patched_ms": 11.742611
+    },
+    {
+      "item": "x01",
+      "repeat": 2,
+      "prompt_tokens": 92,
+      "first_pair": false,
+      "patched_ran_first": true,
+      "installed_ms": 11.905629,
+      "patched_ms": 11.797893
+    },
+    {
+      "item": "x02",
+      "repeat": 1,
+      "prompt_tokens": 89,
+      "first_pair": false,
+      "patched_ran_first": true,
+      "installed_ms": 11.851488,
+      "patched_ms": 11.684461
+    },
+    {
+      "item": "x02",
+      "repeat": 2,
+      "prompt_tokens": 89,
+      "first_pair": false,
+      "patched_ran_first": false,
+      "installed_ms": 11.935975,
+      "patched_ms": 11.762322
+    },
+    {
+      "item": "x03",
+      "repeat": 1,
+      "prompt_tokens": 81,
+      "first_pair": false,
+      "patched_ran_first": false,
+      "installed_ms": 11.687225,
+      "patched_ms": 11.642601
+    },
+    {
+      "item": "x03",
+      "repeat": 2,
+      "prompt_tokens": 81,
+      "first_pair": false,
+      "patched_ran_first": true,
+      "installed_ms": 11.877824,
+      "patched_ms": 11.614145
+    },
+    {
+      "item": "x04",
+      "repeat": 1,
+      "prompt_tokens": 83,
+      "first_pair": false,
+      "patched_ran_first": false,
+      "installed_ms": 11.706336,
+      "patched_ms": 11.650545
+    },
+    {
+      "item": "x04",
+      "repeat": 2,
+      "prompt_tokens": 83,
+      "first_pair": false,
+      "patched_ran_first": true,
+      "installed_ms": 11.736916,
+      "patched_ms": 11.584848
+    },
+    {
+      "item": "x05",
+      "repeat": 1,
+      "prompt_tokens": 66,
+      "first_pair": false,
+      "patched_ran_first": false,
+      "installed_ms": 11.507311,
+      "patched_ms": 11.36332
+    },
+    {
+      "item": "x05",
+      "repeat": 2,
+      "prompt_tokens": 66,
+      "first_pair": false,
+      "patched_ran_first": true,
+      "installed_ms": 11.488376,
+      "patched_ms": 11.465124
+    },
+    {
+      "item": "x06",
+      "repeat": 1,
+      "prompt_tokens": 132,
+      "first_pair": true,
+      "patched_ran_first": false,
+      "installed_ms": 139.04149,
+      "patched_ms": 27.284785
+    },
+    {
+      "item": "x06",
+      "repeat": 2,
+      "prompt_tokens": 132,
+      "first_pair": false,
+      "patched_ran_first": true,
+      "installed_ms": 15.168591,
+      "patched_ms": 15.39167
+    },
+    {
+      "item": "x07",
+      "repeat": 1,
+      "prompt_tokens": 97,
+      "first_pair": false,
+      "patched_ran_first": false,
+      "installed_ms": 11.885619,
+      "patched_ms": 11.777529
+    },
+    {
+      "item": "x07",
+      "repeat": 2,
+      "prompt_tokens": 97,
+      "first_pair": false,
+      "patched_ran_first": true,
+      "installed_ms": 12.103008,
+      "patched_ms": 11.937726
+    },
+    {
+      "item": "x08",
+      "repeat": 1,
+      "prompt_tokens": 142,
+      "first_pair": false,
+      "patched_ran_first": true,
+      "installed_ms": 15.2141,
+      "patched_ms": 15.376987
+    },
+    {
+      "item": "x08",
+      "repeat": 2,
+      "prompt_tokens": 142,
+      "first_pair": false,
+      "patched_ran_first": false,
+      "installed_ms": 15.296452,
+      "patched_ms": 15.131477
+    },
+    {
+      "item": "x09",
+      "repeat": 1,
+      "prompt_tokens": 78,
+      "first_pair": false,
+      "patched_ran_first": false,
+      "installed_ms": 11.718814,
+      "patched_ms": 11.508209
+    },
+    {
+      "item": "x09",
+      "repeat": 2,
+      "prompt_tokens": 78,
+      "first_pair": false,
+      "patched_ran_first": true,
+      "installed_ms": 11.663957,
+      "patched_ms": 11.517722
+    },
+    {
+      "item": "x10",
+      "repeat": 1,
+      "prompt_tokens": 83,
+      "first_pair": false,
+      "patched_ran_first": false,
+      "installed_ms": 11.698241,
+      "patched_ms": 11.566117
+    },
+    {
+      "item": "x10",
+      "repeat": 2,
+      "prompt_tokens": 83,
+      "first_pair": false,
+      "patched_ran_first": true,
+      "installed_ms": 11.745474,
+      "patched_ms": 11.687177
+    },
+    {
+      "item": "x11",
+      "repeat": 1,
+      "prompt_tokens": 98,
+      "first_pair": false,
+      "patched_ran_first": true,
+      "installed_ms": 11.857174,
+      "patched_ms": 11.824208
+    },
+    {
+      "item": "x11",
+      "repeat": 2,
+      "prompt_tokens": 98,
+      "first_pair": false,
+      "patched_ran_first": false,
+      "installed_ms": 12.090605,
+      "patched_ms": 11.966641
+    },
+    {
+      "item": "x12",
+      "repeat": 1,
+      "prompt_tokens": 82,
+      "first_pair": false,
+      "patched_ran_first": true,
+      "installed_ms": 11.741058,
+      "patched_ms": 11.746748
+    },
+    {
+      "item": "x12",
+      "repeat": 2,
+      "prompt_tokens": 82,
+      "first_pair": false,
+      "patched_ran_first": false,
+      "installed_ms": 11.81509,
+      "patched_ms": 11.595413
+    },
+    {
+      "item": "x13",
+      "repeat": 1,
+      "prompt_tokens": 91,
+      "first_pair": false,
+      "patched_ran_first": true,
+      "installed_ms": 11.79474,
+      "patched_ms": 11.725555
+    },
+    {
+      "item": "x13",
+      "repeat": 2,
+      "prompt_tokens": 91,
+      "first_pair": false,
+      "patched_ran_first": false,
+      "installed_ms": 12.037759,
+      "patched_ms": 11.781609
+    },
+    {
+      "item": "x14",
+      "repeat": 1,
+      "prompt_tokens": 74,
+      "first_pair": false,
+      "patched_ran_first": false,
+      "installed_ms": 11.547233,
+      "patched_ms": 11.447686
+    },
+    {
+      "item": "x14",
+      "repeat": 2,
+      "prompt_tokens": 74,
+      "first_pair": false,
+      "patched_ran_first": true,
+      "installed_ms": 11.67405,
+      "patched_ms": 11.516538
+    },
+    {
+      "item": "x15",
+      "repeat": 1,
+      "prompt_tokens": 80,
+      "first_pair": false,
+      "patched_ran_first": false,
+      "installed_ms": 11.696804,
+      "patched_ms": 11.696342
+    },
+    {
+      "item": "x15",
+      "repeat": 2,
+      "prompt_tokens": 80,
+      "first_pair": false,
+      "patched_ran_first": true,
+      "installed_ms": 11.815206,
+      "patched_ms": 11.656339
+    },
+    {
+      "item": "x16",
+      "repeat": 1,
+      "prompt_tokens": 99,
+      "first_pair": false,
+      "patched_ran_first": true,
+      "installed_ms": 12.085133,
+      "patched_ms": 11.899184
+    },
+    {
+      "item": "x16",
+      "repeat": 2,
+      "prompt_tokens": 99,
+      "first_pair": false,
+      "patched_ran_first": false,
+      "installed_ms": 12.054672,
+      "patched_ms": 11.942074
+    },
+    {
+      "item": "x17",
+      "repeat": 1,
+      "prompt_tokens": 86,
+      "first_pair": false,
+      "patched_ran_first": false,
+      "installed_ms": 11.751857,
+      "patched_ms": 11.670026
+    },
+    {
+      "item": "x17",
+      "repeat": 2,
+      "prompt_tokens": 86,
+      "first_pair": false,
+      "patched_ran_first": true,
+      "installed_ms": 11.872729,
+      "patched_ms": 11.636544
+    },
+    {
+      "item": "x18",
+      "repeat": 1,
+      "prompt_tokens": 90,
+      "first_pair": false,
+      "patched_ran_first": true,
+      "installed_ms": 11.923501,
+      "patched_ms": 11.649241
+    },
+    {
+      "item": "x18",
+      "repeat": 2,
+      "prompt_tokens": 90,
+      "first_pair": false,
+      "patched_ran_first": false,
+      "installed_ms": 11.937393,
+      "patched_ms": 11.770631
+    },
+    {
+      "item": "x19",
+      "repeat": 1,
+      "prompt_tokens": 76,
+      "first_pair": false,
+      "patched_ran_first": true,
+      "installed_ms": 11.586378,
+      "patched_ms": 11.510399
+    },
+    {
+      "item": "x19",
+      "repeat": 2,
+      "prompt_tokens": 76,
+      "first_pair": false,
+      "patched_ran_first": false,
+      "installed_ms": 11.674445,
+      "patched_ms": 11.545902
+    },
+    {
+      "item": "x20",
+      "repeat": 1,
+      "prompt_tokens": 80,
+      "first_pair": false,
+      "patched_ran_first": false,
+      "installed_ms": 11.684469,
+      "patched_ms": 11.523322
+    },
+    {
+      "item": "x20",
+      "repeat": 2,
+      "prompt_tokens": 80,
+      "first_pair": false,
+      "patched_ran_first": true,
+      "installed_ms": 11.74048,
+      "patched_ms": 11.591168
+    },
+    {
+      "item": "x21",
+      "repeat": 1,
+      "prompt_tokens": 103,
+      "first_pair": false,
+      "patched_ran_first": false,
+      "installed_ms": 12.167537,
+      "patched_ms": 12.001151
+    },
+    {
+      "item": "x21",
+      "repeat": 2,
+      "prompt_tokens": 103,
+      "first_pair": false,
+      "patched_ran_first": true,
+      "installed_ms": 12.203768,
+      "patched_ms": 11.993793
+    },
+    {
+      "item": "x22",
+      "repeat": 1,
+      "prompt_tokens": 73,
+      "first_pair": false,
+      "patched_ran_first": true,
+      "installed_ms": 11.566724,
+      "patched_ms": 11.469454
+    },
+    {
+      "item": "x22",
+      "repeat": 2,
+      "prompt_tokens": 73,
+      "first_pair": false,
+      "patched_ran_first": false,
+      "installed_ms": 11.589437,
+      "patched_ms": 11.55804
+    },
+    {
+      "item": "x23",
+      "repeat": 1,
+      "prompt_tokens": 106,
+      "first_pair": false,
+      "patched_ran_first": false,
+      "installed_ms": 12.181753,
+      "patched_ms": 12.054557
+    },
+    {
+      "item": "x23",
+      "repeat": 2,
+      "prompt_tokens": 106,
+      "first_pair": false,
+      "patched_ran_first": true,
+      "installed_ms": 12.209237,
+      "patched_ms": 12.054465
+    },
+    {
+      "item": "x24",
+      "repeat": 1,
+      "prompt_tokens": 81,
+      "first_pair": false,
+      "patched_ran_first": false,
+      "installed_ms": 11.744276,
+      "patched_ms": 11.552777
+    },
+    {
+      "item": "x24",
+      "repeat": 2,
+      "prompt_tokens": 81,
+      "first_pair": false,
+      "patched_ran_first": true,
+      "installed_ms": 11.79019,
+      "patched_ms": 11.662267
+    },
+    {
+      "item": "x25",
+      "repeat": 1,
+      "prompt_tokens": 89,
+      "first_pair": false,
+      "patched_ran_first": false,
+      "installed_ms": 11.953545,
+      "patched_ms": 11.728364
+    },
+    {
+      "item": "x25",
+      "repeat": 2,
+      "prompt_tokens": 89,
+      "first_pair": false,
+      "patched_ran_first": true,
+      "installed_ms": 11.924113,
+      "patched_ms": 11.758705
+    },
+    {
+      "item": "x26",
+      "repeat": 1,
+      "prompt_tokens": 85,
+      "first_pair": false,
+      "patched_ran_first": false,
+      "installed_ms": 11.699186,
+      "patched_ms": 11.57658
+    },
+    {
+      "item": "x26",
+      "repeat": 2,
+      "prompt_tokens": 85,
+      "first_pair": false,
+      "patched_ran_first": true,
+      "installed_ms": 11.845221,
+      "patched_ms": 11.652213
+    },
+    {
+      "item": "x27",
+      "repeat": 1,
+      "prompt_tokens": 79,
+      "first_pair": false,
+      "patched_ran_first": false,
+      "installed_ms": 11.69188,
+      "patched_ms": 11.547072
+    },
+    {
+      "item": "x27",
+      "repeat": 2,
+      "prompt_tokens": 79,
+      "first_pair": false,
+      "patched_ran_first": true,
+      "installed_ms": 11.748035,
+      "patched_ms": 11.710839
+    },
+    {
+      "item": "x28",
+      "repeat": 1,
+      "prompt_tokens": 87,
+      "first_pair": false,
+      "patched_ran_first": false,
+      "installed_ms": 11.76639,
+      "patched_ms": 11.660279
+    },
+    {
+      "item": "x28",
+      "repeat": 2,
+      "prompt_tokens": 87,
+      "first_pair": false,
+      "patched_ran_first": true,
+      "installed_ms": 11.860384,
+      "patched_ms": 11.697408
+    },
+    {
+      "item": "x29",
+      "repeat": 1,
+      "prompt_tokens": 90,
+      "first_pair": false,
+      "patched_ran_first": false,
+      "installed_ms": 11.860144,
+      "patched_ms": 11.706896
+    },
+    {
+      "item": "x29",
+      "repeat": 2,
+      "prompt_tokens": 90,
+      "first_pair": false,
+      "patched_ran_first": true,
+      "installed_ms": 11.882425,
+      "patched_ms": 11.735508
+    },
+    {
+      "item": "x30",
+      "repeat": 1,
+      "prompt_tokens": 69,
+      "first_pair": false,
+      "patched_ran_first": false,
+      "installed_ms": 11.517497,
+      "patched_ms": 11.45737
+    },
+    {
+      "item": "x30",
+      "repeat": 2,
+      "prompt_tokens": 69,
+      "first_pair": false,
+      "patched_ran_first": true,
+      "installed_ms": 11.531035,
+      "patched_ms": 11.44827
+    },
+    {
+      "item": "x31",
+      "repeat": 1,
+      "prompt_tokens": 94,
+      "first_pair": false,
+      "patched_ran_first": true,
+      "installed_ms": 11.951239,
+      "patched_ms": 11.735508
+    },
+    {
+      "item": "x31",
+      "repeat": 2,
+      "prompt_tokens": 94,
+      "first_pair": false,
+      "patched_ran_first": false,
+      "installed_ms": 11.974063,
+      "patched_ms": 11.859395
+    },
+    {
+      "item": "x32",
+      "repeat": 1,
+      "prompt_tokens": 90,
+      "first_pair": false,
+      "patched_ran_first": true,
+      "installed_ms": 11.899057,
+      "patched_ms": 11.772775
+    },
+    {
+      "item": "x32",
+      "repeat": 2,
+      "prompt_tokens": 90,
+      "first_pair": false,
+      "patched_ran_first": false,
+      "installed_ms": 11.944385,
+      "patched_ms": 11.860173
+    },
+    {
+      "item": "x33",
+      "repeat": 1,
+      "prompt_tokens": 100,
+      "first_pair": false,
+      "patched_ran_first": true,
+      "installed_ms": 11.970584,
+      "patched_ms": 11.879416
+    },
+    {
+      "item": "x33",
+      "repeat": 2,
+      "prompt_tokens": 100,
+      "first_pair": false,
+      "patched_ran_first": false,
+      "installed_ms": 12.075182,
+      "patched_ms": 11.940681
+    },
+    {
+      "item": "x34",
+      "repeat": 1,
+      "prompt_tokens": 87,
+      "first_pair": false,
+      "patched_ran_first": false,
+      "installed_ms": 11.744353,
+      "patched_ms": 11.548535
+    },
+    {
+      "item": "x34",
+      "repeat": 2,
+      "prompt_tokens": 87,
+      "first_pair": false,
+      "patched_ran_first": true,
+      "installed_ms": 11.792936,
+      "patched_ms": 11.672379
+    },
+    {
+      "item": "x35",
+      "repeat": 1,
+      "prompt_tokens": 70,
+      "first_pair": false,
+      "patched_ran_first": true,
+      "installed_ms": 11.519319,
+      "patched_ms": 11.436355
+    },
+    {
+      "item": "x35",
+      "repeat": 2,
+      "prompt_tokens": 70,
+      "first_pair": false,
+      "patched_ran_first": false,
+      "installed_ms": 11.602954,
+      "patched_ms": 11.500044
+    },
+    {
+      "item": "x36",
+      "repeat": 1,
+      "prompt_tokens": 94,
+      "first_pair": false,
+      "patched_ran_first": false,
+      "installed_ms": 11.948375,
+      "patched_ms": 11.777751
+    },
+    {
+      "item": "x36",
+      "repeat": 2,
+      "prompt_tokens": 94,
+      "first_pair": false,
+      "patched_ran_first": true,
+      "installed_ms": 11.976485,
+      "patched_ms": 11.968428
+    },
+    {
+      "item": "x37",
+      "repeat": 1,
+      "prompt_tokens": 107,
+      "first_pair": false,
+      "patched_ran_first": true,
+      "installed_ms": 12.252511,
+      "patched_ms": 12.0127
+    },
+    {
+      "item": "x37",
+      "repeat": 2,
+      "prompt_tokens": 107,
+      "first_pair": false,
+      "patched_ran_first": false,
+      "installed_ms": 12.163653,
+      "patched_ms": 12.085919
+    },
+    {
+      "item": "x38",
+      "repeat": 1,
+      "prompt_tokens": 85,
+      "first_pair": false,
+      "patched_ran_first": false,
+      "installed_ms": 11.738676,
+      "patched_ms": 11.62557
+    },
+    {
+      "item": "x38",
+      "repeat": 2,
+      "prompt_tokens": 85,
+      "first_pair": false,
+      "patched_ran_first": true,
+      "installed_ms": 11.844087,
+      "patched_ms": 11.693985
+    },
+    {
+      "item": "x39",
+      "repeat": 1,
+      "prompt_tokens": 93,
+      "first_pair": false,
+      "patched_ran_first": false,
+      "installed_ms": 12.005117,
+      "patched_ms": 11.595939
+    },
+    {
+      "item": "x39",
+      "repeat": 2,
+      "prompt_tokens": 93,
+      "first_pair": false,
+      "patched_ran_first": true,
+      "installed_ms": 11.949569,
+      "patched_ms": 11.809621
+    },
+    {
+      "item": "x40",
+      "repeat": 1,
+      "prompt_tokens": 94,
+      "first_pair": false,
+      "patched_ran_first": false,
+      "installed_ms": 11.943699,
+      "patched_ms": 11.757098
+    },
+    {
+      "item": "x40",
+      "repeat": 2,
+      "prompt_tokens": 94,
+      "first_pair": false,
+      "patched_ran_first": true,
+      "installed_ms": 11.966592,
+      "patched_ms": 11.858964
+    },
+    {
+      "item": "x41",
+      "repeat": 1,
+      "prompt_tokens": 97,
+      "first_pair": false,
+      "patched_ran_first": true,
+      "installed_ms": 12.019145,
+      "patched_ms": 11.904209
+    },
+    {
+      "item": "x41",
+      "repeat": 2,
+      "prompt_tokens": 97,
+      "first_pair": false,
+      "patched_ran_first": false,
+      "installed_ms": 12.042776,
+      "patched_ms": 11.930795
+    },
+    {
+      "item": "x42",
+      "repeat": 1,
+      "prompt_tokens": 92,
+      "first_pair": false,
+      "patched_ran_first": true,
+      "installed_ms": 11.943988,
+      "patched_ms": 11.786351
+    },
+    {
+      "item": "x42",
+      "repeat": 2,
+      "prompt_tokens": 92,
+      "first_pair": false,
+      "patched_ran_first": false,
+      "installed_ms": 11.921743,
+      "patched_ms": 11.794925
+    },
+    {
+      "item": "x43",
+      "repeat": 1,
+      "prompt_tokens": 110,
+      "first_pair": false,
+      "patched_ran_first": true,
+      "installed_ms": 12.25749,
+      "patched_ms": 12.206371
+    },
+    {
+      "item": "x43",
+      "repeat": 2,
+      "prompt_tokens": 110,
+      "first_pair": false,
+      "patched_ran_first": false,
+      "installed_ms": 12.25204,
+      "patched_ms": 12.069583
+    },
+    {
+      "item": "x44",
+      "repeat": 1,
+      "prompt_tokens": 91,
+      "first_pair": false,
+      "patched_ran_first": true,
+      "installed_ms": 11.97516,
+      "patched_ms": 11.698713
+    },
+    {
+      "item": "x44",
+      "repeat": 2,
+      "prompt_tokens": 91,
+      "first_pair": false,
+      "patched_ran_first": false,
+      "installed_ms": 12.030732,
+      "patched_ms": 11.774841
+    },
+    {
+      "item": "x45",
+      "repeat": 1,
+      "prompt_tokens": 75,
+      "first_pair": false,
+      "patched_ran_first": false,
+      "installed_ms": 11.597369,
+      "patched_ms": 11.47765
+    },
+    {
+      "item": "x45",
+      "repeat": 2,
+      "prompt_tokens": 75,
+      "first_pair": false,
+      "patched_ran_first": true,
+      "installed_ms": 11.683169,
+      "patched_ms": 11.52578
+    },
+    {
+      "item": "x46",
+      "repeat": 1,
+      "prompt_tokens": 119,
+      "first_pair": false,
+      "patched_ran_first": true,
+      "installed_ms": 12.351613,
+      "patched_ms": 12.258246
+    },
+    {
+      "item": "x46",
+      "repeat": 2,
+      "prompt_tokens": 119,
+      "first_pair": true,
+      "patched_ran_first": false,
+      "installed_ms": 96.98571,
+      "patched_ms": 24.509097
+    },
+    {
+      "item": "x47",
+      "repeat": 1,
+      "prompt_tokens": 63,
+      "first_pair": false,
+      "patched_ran_first": false,
+      "installed_ms": 10.2103,
+      "patched_ms": 10.132988
+    },
+    {
+      "item": "x47",
+      "repeat": 2,
+      "prompt_tokens": 63,
+      "first_pair": false,
+      "patched_ran_first": true,
+      "installed_ms": 10.240356,
+      "patched_ms": 10.184212
+    }
+  ]
+}

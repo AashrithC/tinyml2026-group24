@@ -1,0 +1,11 @@
+--- a/kernels/csrc/fused_attention/fused_attention_fine_grained/fine_grained_common/applyBiasRopeUpdateKVCache.h
++++ b/kernels/csrc/fused_attention/fused_attention_fine_grained/fine_grained_common/applyBiasRopeUpdateKVCache.h
+@@ -326,7 +326,7 @@
+         // on-the-fly quantization and scaling factor calculation
+         float k_max, v_max, k_min, v_min, cur_k_scale_orig_quant, cur_v_scale_orig_quant, cur_k_zeros, cur_v_zeros;
+         // printf("$$$Modified$$$");
+-        if (valid_kv_cache_pos)
++        if (valid_kv_cache_pos && (head_idx == kv_head_idx * qheads_per_kv_head))
+         {
+             if constexpr (ENABLE_ZEROS)
+             {

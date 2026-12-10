@@ -1,0 +1,11 @@
+stage,contrast,repeat,old_qualified,new_qualified,offered,rescues,losses,ids_differ
+confirmation,interleaved repeated,1,21,20,576,0,1,0
+confirmation,interleaved versus consecutive,1,16,21,576,7,2,0
+confirmation,interleaved versus native,1,17,21,576,5,1,0
+confirmation,interleaved versus whole,1,21,21,576,6,6,0
+confirmation,interleaved versus whole,2,17,20,576,5,2,0
+confirmation,whole repeated,1,21,17,576,0,4,0
+development,interleaved versus consecutive,1,0,1,192,1,0,0
+development,interleaved versus native,1,0,1,192,1,0,0
+development,interleaved versus whole,1,0,1,192,1,0,0
+transfer,interleaved versus whole,1,2,3,144,1,0,0

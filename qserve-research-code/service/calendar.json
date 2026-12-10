@@ -1,0 +1,892 @@
+{
+  "smoke": [
+    {
+      "stage": "smoke",
+      "id": "service-smoke-interleaved-r1",
+      "block": "smoke",
+      "arm": "interleaved",
+      "repeat": 1,
+      "trace": "service/traces/smoke.json",
+      "trace_sha": "df1cdbe7047e4c157583772dac45707004b2cfb824f5ab1bb56745f1ad64beb1"
+    },
+    {
+      "stage": "smoke",
+      "id": "service-smoke-native-r1",
+      "block": "smoke",
+      "arm": "native",
+      "repeat": 1,
+      "trace": "service/traces/smoke.json",
+      "trace_sha": "df1cdbe7047e4c157583772dac45707004b2cfb824f5ab1bb56745f1ad64beb1"
+    },
+    {
+      "stage": "smoke",
+      "id": "service-smoke-consecutive-r1",
+      "block": "smoke",
+      "arm": "consecutive",
+      "repeat": 1,
+      "trace": "service/traces/smoke.json",
+      "trace_sha": "df1cdbe7047e4c157583772dac45707004b2cfb824f5ab1bb56745f1ad64beb1"
+    },
+    {
+      "stage": "smoke",
+      "id": "service-smoke-whole-r1",
+      "block": "smoke",
+      "arm": "whole",
+      "repeat": 1,
+      "trace": "service/traces/smoke.json",
+      "trace_sha": "df1cdbe7047e4c157583772dac45707004b2cfb824f5ab1bb56745f1ad64beb1"
+    }
+  ],
+  "development": [
+    {
+      "stage": "development",
+      "id": "service-calibration-09-whole-r1",
+      "block": "calibration-09",
+      "arm": "whole",
+      "repeat": 1,
+      "trace": "service/traces/calibration-09.json",
+      "trace_sha": "469c70c3dcbe933803397911a9101370fc96966dc78a5afc44933f0326dce797"
+    },
+    {
+      "stage": "development",
+      "id": "service-calibration-09-interleaved-r1",
+      "block": "calibration-09",
+      "arm": "interleaved",
+      "repeat": 1,
+      "trace": "service/traces/calibration-09.json",
+      "trace_sha": "469c70c3dcbe933803397911a9101370fc96966dc78a5afc44933f0326dce797"
+    },
+    {
+      "stage": "development",
+      "id": "service-calibration-09-consecutive-r1",
+      "block": "calibration-09",
+      "arm": "consecutive",
+      "repeat": 1,
+      "trace": "service/traces/calibration-09.json",
+      "trace_sha": "469c70c3dcbe933803397911a9101370fc96966dc78a5afc44933f0326dce797"
+    },
+    {
+      "stage": "development",
+      "id": "service-calibration-09-native-r1",
+      "block": "calibration-09",
+      "arm": "native",
+      "repeat": 1,
+      "trace": "service/traces/calibration-09.json",
+      "trace_sha": "469c70c3dcbe933803397911a9101370fc96966dc78a5afc44933f0326dce797"
+    },
+    {
+      "stage": "development",
+      "id": "service-calibration-05-whole-r1",
+      "block": "calibration-05",
+      "arm": "whole",
+      "repeat": 1,
+      "trace": "service/traces/calibration-05.json",
+      "trace_sha": "21a63e5c09758813d9636c037c1abc2e50135e90abe60172a7867cdbcad4f559"
+    },
+    {
+      "stage": "development",
+      "id": "service-calibration-05-consecutive-r1",
+      "block": "calibration-05",
+      "arm": "consecutive",
+      "repeat": 1,
+      "trace": "service/traces/calibration-05.json",
+      "trace_sha": "21a63e5c09758813d9636c037c1abc2e50135e90abe60172a7867cdbcad4f559"
+    },
+    {
+      "stage": "development",
+      "id": "service-calibration-05-interleaved-r1",
+      "block": "calibration-05",
+      "arm": "interleaved",
+      "repeat": 1,
+      "trace": "service/traces/calibration-05.json",
+      "trace_sha": "21a63e5c09758813d9636c037c1abc2e50135e90abe60172a7867cdbcad4f559"
+    },
+    {
+      "stage": "development",
+      "id": "service-calibration-05-native-r1",
+      "block": "calibration-05",
+      "arm": "native",
+      "repeat": 1,
+      "trace": "service/traces/calibration-05.json",
+      "trace_sha": "21a63e5c09758813d9636c037c1abc2e50135e90abe60172a7867cdbcad4f559"
+    },
+    {
+      "stage": "development",
+      "id": "service-calibration-13-consecutive-r1",
+      "block": "calibration-13",
+      "arm": "consecutive",
+      "repeat": 1,
+      "trace": "service/traces/calibration-13.json",
+      "trace_sha": "fa0d8dd77b98a56d2c267a613141e34ada02e28103b375c9f637e8f1554b11c7"
+    },
+    {
+      "stage": "development",
+      "id": "service-calibration-13-interleaved-r1",
+      "block": "calibration-13",
+      "arm": "interleaved",
+      "repeat": 1,
+      "trace": "service/traces/calibration-13.json",
+      "trace_sha": "fa0d8dd77b98a56d2c267a613141e34ada02e28103b375c9f637e8f1554b11c7"
+    },
+    {
+      "stage": "development",
+      "id": "service-calibration-13-whole-r1",
+      "block": "calibration-13",
+      "arm": "whole",
+      "repeat": 1,
+      "trace": "service/traces/calibration-13.json",
+      "trace_sha": "fa0d8dd77b98a56d2c267a613141e34ada02e28103b375c9f637e8f1554b11c7"
+    },
+    {
+      "stage": "development",
+      "id": "service-calibration-13-native-r1",
+      "block": "calibration-13",
+      "arm": "native",
+      "repeat": 1,
+      "trace": "service/traces/calibration-13.json",
+      "trace_sha": "fa0d8dd77b98a56d2c267a613141e34ada02e28103b375c9f637e8f1554b11c7"
+    },
+    {
+      "stage": "development",
+      "id": "service-calibration-01-native-r1",
+      "block": "calibration-01",
+      "arm": "native",
+      "repeat": 1,
+      "trace": "service/traces/calibration-01.json",
+      "trace_sha": "b8156fb8e7d1e2a1a6177a134116afbba48029bf3005b45de85c614472fa1ff4"
+    },
+    {
+      "stage": "development",
+      "id": "service-calibration-01-whole-r1",
+      "block": "calibration-01",
+      "arm": "whole",
+      "repeat": 1,
+      "trace": "service/traces/calibration-01.json",
+      "trace_sha": "b8156fb8e7d1e2a1a6177a134116afbba48029bf3005b45de85c614472fa1ff4"
+    },
+    {
+      "stage": "development",
+      "id": "service-calibration-01-consecutive-r1",
+      "block": "calibration-01",
+      "arm": "consecutive",
+      "repeat": 1,
+      "trace": "service/traces/calibration-01.json",
+      "trace_sha": "b8156fb8e7d1e2a1a6177a134116afbba48029bf3005b45de85c614472fa1ff4"
+    },
+    {
+      "stage": "development",
+      "id": "service-calibration-01-interleaved-r1",
+      "block": "calibration-01",
+      "arm": "interleaved",
+      "repeat": 1,
+      "trace": "service/traces/calibration-01.json",
+      "trace_sha": "b8156fb8e7d1e2a1a6177a134116afbba48029bf3005b45de85c614472fa1ff4"
+    }
+  ],
+  "confirmation": [
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-04-native-r1",
+      "block": "confirmation-04",
+      "arm": "native",
+      "repeat": 1,
+      "trace": "service/traces/confirmation-04.json",
+      "trace_sha": "6edf16bf236b40ab4f2782d85795bfeff5f551a7a0cf996df1eee8d15d341ae9"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-04-whole-r1",
+      "block": "confirmation-04",
+      "arm": "whole",
+      "repeat": 1,
+      "trace": "service/traces/confirmation-04.json",
+      "trace_sha": "6edf16bf236b40ab4f2782d85795bfeff5f551a7a0cf996df1eee8d15d341ae9"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-04-consecutive-r1",
+      "block": "confirmation-04",
+      "arm": "consecutive",
+      "repeat": 1,
+      "trace": "service/traces/confirmation-04.json",
+      "trace_sha": "6edf16bf236b40ab4f2782d85795bfeff5f551a7a0cf996df1eee8d15d341ae9"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-04-interleaved-r1",
+      "block": "confirmation-04",
+      "arm": "interleaved",
+      "repeat": 1,
+      "trace": "service/traces/confirmation-04.json",
+      "trace_sha": "6edf16bf236b40ab4f2782d85795bfeff5f551a7a0cf996df1eee8d15d341ae9"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-03-interleaved-r1",
+      "block": "confirmation-03",
+      "arm": "interleaved",
+      "repeat": 1,
+      "trace": "service/traces/confirmation-03.json",
+      "trace_sha": "b20ef7a8b61785050102ca76e08afbb27b914ae9403b3cb21a57c0939c835a88"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-03-native-r1",
+      "block": "confirmation-03",
+      "arm": "native",
+      "repeat": 1,
+      "trace": "service/traces/confirmation-03.json",
+      "trace_sha": "b20ef7a8b61785050102ca76e08afbb27b914ae9403b3cb21a57c0939c835a88"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-03-whole-r1",
+      "block": "confirmation-03",
+      "arm": "whole",
+      "repeat": 1,
+      "trace": "service/traces/confirmation-03.json",
+      "trace_sha": "b20ef7a8b61785050102ca76e08afbb27b914ae9403b3cb21a57c0939c835a88"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-03-consecutive-r1",
+      "block": "confirmation-03",
+      "arm": "consecutive",
+      "repeat": 1,
+      "trace": "service/traces/confirmation-03.json",
+      "trace_sha": "b20ef7a8b61785050102ca76e08afbb27b914ae9403b3cb21a57c0939c835a88"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-10-native-r1",
+      "block": "confirmation-10",
+      "arm": "native",
+      "repeat": 1,
+      "trace": "service/traces/confirmation-10.json",
+      "trace_sha": "da1009267d8ea8fccf45a4d233b198f0f9452c06bb2df63d0d74225fdf0e8da4"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-10-interleaved-r1",
+      "block": "confirmation-10",
+      "arm": "interleaved",
+      "repeat": 1,
+      "trace": "service/traces/confirmation-10.json",
+      "trace_sha": "da1009267d8ea8fccf45a4d233b198f0f9452c06bb2df63d0d74225fdf0e8da4"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-10-whole-r1",
+      "block": "confirmation-10",
+      "arm": "whole",
+      "repeat": 1,
+      "trace": "service/traces/confirmation-10.json",
+      "trace_sha": "da1009267d8ea8fccf45a4d233b198f0f9452c06bb2df63d0d74225fdf0e8da4"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-10-consecutive-r1",
+      "block": "confirmation-10",
+      "arm": "consecutive",
+      "repeat": 1,
+      "trace": "service/traces/confirmation-10.json",
+      "trace_sha": "da1009267d8ea8fccf45a4d233b198f0f9452c06bb2df63d0d74225fdf0e8da4"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-16-whole-r1",
+      "block": "confirmation-16",
+      "arm": "whole",
+      "repeat": 1,
+      "trace": "service/traces/confirmation-16.json",
+      "trace_sha": "3876644fe8f518bc47c9f2e4dc3eb8532c02a3b7ec735ac3d288cdce11e720a9"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-16-native-r1",
+      "block": "confirmation-16",
+      "arm": "native",
+      "repeat": 1,
+      "trace": "service/traces/confirmation-16.json",
+      "trace_sha": "3876644fe8f518bc47c9f2e4dc3eb8532c02a3b7ec735ac3d288cdce11e720a9"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-16-consecutive-r1",
+      "block": "confirmation-16",
+      "arm": "consecutive",
+      "repeat": 1,
+      "trace": "service/traces/confirmation-16.json",
+      "trace_sha": "3876644fe8f518bc47c9f2e4dc3eb8532c02a3b7ec735ac3d288cdce11e720a9"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-16-interleaved-r1",
+      "block": "confirmation-16",
+      "arm": "interleaved",
+      "repeat": 1,
+      "trace": "service/traces/confirmation-16.json",
+      "trace_sha": "3876644fe8f518bc47c9f2e4dc3eb8532c02a3b7ec735ac3d288cdce11e720a9"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-07-native-r1",
+      "block": "confirmation-07",
+      "arm": "native",
+      "repeat": 1,
+      "trace": "service/traces/confirmation-07.json",
+      "trace_sha": "f5cb0c650b8dde2becc6624f9662cdf504822bedfcf684a46ef0b837f38344f8"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-07-interleaved-r1",
+      "block": "confirmation-07",
+      "arm": "interleaved",
+      "repeat": 1,
+      "trace": "service/traces/confirmation-07.json",
+      "trace_sha": "f5cb0c650b8dde2becc6624f9662cdf504822bedfcf684a46ef0b837f38344f8"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-07-consecutive-r1",
+      "block": "confirmation-07",
+      "arm": "consecutive",
+      "repeat": 1,
+      "trace": "service/traces/confirmation-07.json",
+      "trace_sha": "f5cb0c650b8dde2becc6624f9662cdf504822bedfcf684a46ef0b837f38344f8"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-07-whole-r1",
+      "block": "confirmation-07",
+      "arm": "whole",
+      "repeat": 1,
+      "trace": "service/traces/confirmation-07.json",
+      "trace_sha": "f5cb0c650b8dde2becc6624f9662cdf504822bedfcf684a46ef0b837f38344f8"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-08-consecutive-r1",
+      "block": "confirmation-08",
+      "arm": "consecutive",
+      "repeat": 1,
+      "trace": "service/traces/confirmation-08.json",
+      "trace_sha": "acf72d04886dc5cbfa1c1455519ce38b79398b532dddb82e4863ff0a513bd9b3"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-08-interleaved-r1",
+      "block": "confirmation-08",
+      "arm": "interleaved",
+      "repeat": 1,
+      "trace": "service/traces/confirmation-08.json",
+      "trace_sha": "acf72d04886dc5cbfa1c1455519ce38b79398b532dddb82e4863ff0a513bd9b3"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-08-whole-r1",
+      "block": "confirmation-08",
+      "arm": "whole",
+      "repeat": 1,
+      "trace": "service/traces/confirmation-08.json",
+      "trace_sha": "acf72d04886dc5cbfa1c1455519ce38b79398b532dddb82e4863ff0a513bd9b3"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-08-native-r1",
+      "block": "confirmation-08",
+      "arm": "native",
+      "repeat": 1,
+      "trace": "service/traces/confirmation-08.json",
+      "trace_sha": "acf72d04886dc5cbfa1c1455519ce38b79398b532dddb82e4863ff0a513bd9b3"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-02-whole-r1",
+      "block": "confirmation-02",
+      "arm": "whole",
+      "repeat": 1,
+      "trace": "service/traces/confirmation-02.json",
+      "trace_sha": "f4a2de9b037aad1273c73bdb13c44bd8faa4f15a55caa8a31d901942fc7cf624"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-02-consecutive-r1",
+      "block": "confirmation-02",
+      "arm": "consecutive",
+      "repeat": 1,
+      "trace": "service/traces/confirmation-02.json",
+      "trace_sha": "f4a2de9b037aad1273c73bdb13c44bd8faa4f15a55caa8a31d901942fc7cf624"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-02-native-r1",
+      "block": "confirmation-02",
+      "arm": "native",
+      "repeat": 1,
+      "trace": "service/traces/confirmation-02.json",
+      "trace_sha": "f4a2de9b037aad1273c73bdb13c44bd8faa4f15a55caa8a31d901942fc7cf624"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-02-interleaved-r1",
+      "block": "confirmation-02",
+      "arm": "interleaved",
+      "repeat": 1,
+      "trace": "service/traces/confirmation-02.json",
+      "trace_sha": "f4a2de9b037aad1273c73bdb13c44bd8faa4f15a55caa8a31d901942fc7cf624"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-14-consecutive-r1",
+      "block": "confirmation-14",
+      "arm": "consecutive",
+      "repeat": 1,
+      "trace": "service/traces/confirmation-14.json",
+      "trace_sha": "68f2595433cbe5088efcdb3d42b3d30d6f7b3b0838125ba38d74c7a5e3bfbf22"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-14-whole-r1",
+      "block": "confirmation-14",
+      "arm": "whole",
+      "repeat": 1,
+      "trace": "service/traces/confirmation-14.json",
+      "trace_sha": "68f2595433cbe5088efcdb3d42b3d30d6f7b3b0838125ba38d74c7a5e3bfbf22"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-14-native-r1",
+      "block": "confirmation-14",
+      "arm": "native",
+      "repeat": 1,
+      "trace": "service/traces/confirmation-14.json",
+      "trace_sha": "68f2595433cbe5088efcdb3d42b3d30d6f7b3b0838125ba38d74c7a5e3bfbf22"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-14-interleaved-r1",
+      "block": "confirmation-14",
+      "arm": "interleaved",
+      "repeat": 1,
+      "trace": "service/traces/confirmation-14.json",
+      "trace_sha": "68f2595433cbe5088efcdb3d42b3d30d6f7b3b0838125ba38d74c7a5e3bfbf22"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-11-interleaved-r1",
+      "block": "confirmation-11",
+      "arm": "interleaved",
+      "repeat": 1,
+      "trace": "service/traces/confirmation-11.json",
+      "trace_sha": "0d55a426b5b1f744c46a92363409559926da736b0febde07caba7bc2804b6ef9"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-11-whole-r1",
+      "block": "confirmation-11",
+      "arm": "whole",
+      "repeat": 1,
+      "trace": "service/traces/confirmation-11.json",
+      "trace_sha": "0d55a426b5b1f744c46a92363409559926da736b0febde07caba7bc2804b6ef9"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-11-native-r1",
+      "block": "confirmation-11",
+      "arm": "native",
+      "repeat": 1,
+      "trace": "service/traces/confirmation-11.json",
+      "trace_sha": "0d55a426b5b1f744c46a92363409559926da736b0febde07caba7bc2804b6ef9"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-11-consecutive-r1",
+      "block": "confirmation-11",
+      "arm": "consecutive",
+      "repeat": 1,
+      "trace": "service/traces/confirmation-11.json",
+      "trace_sha": "0d55a426b5b1f744c46a92363409559926da736b0febde07caba7bc2804b6ef9"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-12-interleaved-r1",
+      "block": "confirmation-12",
+      "arm": "interleaved",
+      "repeat": 1,
+      "trace": "service/traces/confirmation-12.json",
+      "trace_sha": "32e33b209821af8e9fd521f04b2a8b69d0e514a2a5af2d954c682a646c0e1f6d"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-12-whole-r1",
+      "block": "confirmation-12",
+      "arm": "whole",
+      "repeat": 1,
+      "trace": "service/traces/confirmation-12.json",
+      "trace_sha": "32e33b209821af8e9fd521f04b2a8b69d0e514a2a5af2d954c682a646c0e1f6d"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-12-consecutive-r1",
+      "block": "confirmation-12",
+      "arm": "consecutive",
+      "repeat": 1,
+      "trace": "service/traces/confirmation-12.json",
+      "trace_sha": "32e33b209821af8e9fd521f04b2a8b69d0e514a2a5af2d954c682a646c0e1f6d"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-12-native-r1",
+      "block": "confirmation-12",
+      "arm": "native",
+      "repeat": 1,
+      "trace": "service/traces/confirmation-12.json",
+      "trace_sha": "32e33b209821af8e9fd521f04b2a8b69d0e514a2a5af2d954c682a646c0e1f6d"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-06-interleaved-r1",
+      "block": "confirmation-06",
+      "arm": "interleaved",
+      "repeat": 1,
+      "trace": "service/traces/confirmation-06.json",
+      "trace_sha": "83658cbd2298f3cce2e931bf2965d6fa41e579d80e630dbed84b0aa2a1a39eff"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-06-consecutive-r1",
+      "block": "confirmation-06",
+      "arm": "consecutive",
+      "repeat": 1,
+      "trace": "service/traces/confirmation-06.json",
+      "trace_sha": "83658cbd2298f3cce2e931bf2965d6fa41e579d80e630dbed84b0aa2a1a39eff"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-06-whole-r1",
+      "block": "confirmation-06",
+      "arm": "whole",
+      "repeat": 1,
+      "trace": "service/traces/confirmation-06.json",
+      "trace_sha": "83658cbd2298f3cce2e931bf2965d6fa41e579d80e630dbed84b0aa2a1a39eff"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-06-native-r1",
+      "block": "confirmation-06",
+      "arm": "native",
+      "repeat": 1,
+      "trace": "service/traces/confirmation-06.json",
+      "trace_sha": "83658cbd2298f3cce2e931bf2965d6fa41e579d80e630dbed84b0aa2a1a39eff"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-15-interleaved-r1",
+      "block": "confirmation-15",
+      "arm": "interleaved",
+      "repeat": 1,
+      "trace": "service/traces/confirmation-15.json",
+      "trace_sha": "c7a644f1a4455e993094060cd7f3704806d610f53ce66147dbf3343a179a726e"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-15-native-r1",
+      "block": "confirmation-15",
+      "arm": "native",
+      "repeat": 1,
+      "trace": "service/traces/confirmation-15.json",
+      "trace_sha": "c7a644f1a4455e993094060cd7f3704806d610f53ce66147dbf3343a179a726e"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-15-consecutive-r1",
+      "block": "confirmation-15",
+      "arm": "consecutive",
+      "repeat": 1,
+      "trace": "service/traces/confirmation-15.json",
+      "trace_sha": "c7a644f1a4455e993094060cd7f3704806d610f53ce66147dbf3343a179a726e"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-15-whole-r1",
+      "block": "confirmation-15",
+      "arm": "whole",
+      "repeat": 1,
+      "trace": "service/traces/confirmation-15.json",
+      "trace_sha": "c7a644f1a4455e993094060cd7f3704806d610f53ce66147dbf3343a179a726e"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-16-interleaved-r2",
+      "block": "confirmation-16",
+      "arm": "interleaved",
+      "repeat": 2,
+      "trace": "service/traces/confirmation-16.json",
+      "trace_sha": "3876644fe8f518bc47c9f2e4dc3eb8532c02a3b7ec735ac3d288cdce11e720a9"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-16-whole-r2",
+      "block": "confirmation-16",
+      "arm": "whole",
+      "repeat": 2,
+      "trace": "service/traces/confirmation-16.json",
+      "trace_sha": "3876644fe8f518bc47c9f2e4dc3eb8532c02a3b7ec735ac3d288cdce11e720a9"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-02-interleaved-r2",
+      "block": "confirmation-02",
+      "arm": "interleaved",
+      "repeat": 2,
+      "trace": "service/traces/confirmation-02.json",
+      "trace_sha": "f4a2de9b037aad1273c73bdb13c44bd8faa4f15a55caa8a31d901942fc7cf624"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-02-whole-r2",
+      "block": "confirmation-02",
+      "arm": "whole",
+      "repeat": 2,
+      "trace": "service/traces/confirmation-02.json",
+      "trace_sha": "f4a2de9b037aad1273c73bdb13c44bd8faa4f15a55caa8a31d901942fc7cf624"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-15-whole-r2",
+      "block": "confirmation-15",
+      "arm": "whole",
+      "repeat": 2,
+      "trace": "service/traces/confirmation-15.json",
+      "trace_sha": "c7a644f1a4455e993094060cd7f3704806d610f53ce66147dbf3343a179a726e"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-15-interleaved-r2",
+      "block": "confirmation-15",
+      "arm": "interleaved",
+      "repeat": 2,
+      "trace": "service/traces/confirmation-15.json",
+      "trace_sha": "c7a644f1a4455e993094060cd7f3704806d610f53ce66147dbf3343a179a726e"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-06-whole-r2",
+      "block": "confirmation-06",
+      "arm": "whole",
+      "repeat": 2,
+      "trace": "service/traces/confirmation-06.json",
+      "trace_sha": "83658cbd2298f3cce2e931bf2965d6fa41e579d80e630dbed84b0aa2a1a39eff"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-06-interleaved-r2",
+      "block": "confirmation-06",
+      "arm": "interleaved",
+      "repeat": 2,
+      "trace": "service/traces/confirmation-06.json",
+      "trace_sha": "83658cbd2298f3cce2e931bf2965d6fa41e579d80e630dbed84b0aa2a1a39eff"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-12-whole-r2",
+      "block": "confirmation-12",
+      "arm": "whole",
+      "repeat": 2,
+      "trace": "service/traces/confirmation-12.json",
+      "trace_sha": "32e33b209821af8e9fd521f04b2a8b69d0e514a2a5af2d954c682a646c0e1f6d"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-12-interleaved-r2",
+      "block": "confirmation-12",
+      "arm": "interleaved",
+      "repeat": 2,
+      "trace": "service/traces/confirmation-12.json",
+      "trace_sha": "32e33b209821af8e9fd521f04b2a8b69d0e514a2a5af2d954c682a646c0e1f6d"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-07-whole-r2",
+      "block": "confirmation-07",
+      "arm": "whole",
+      "repeat": 2,
+      "trace": "service/traces/confirmation-07.json",
+      "trace_sha": "f5cb0c650b8dde2becc6624f9662cdf504822bedfcf684a46ef0b837f38344f8"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-07-interleaved-r2",
+      "block": "confirmation-07",
+      "arm": "interleaved",
+      "repeat": 2,
+      "trace": "service/traces/confirmation-07.json",
+      "trace_sha": "f5cb0c650b8dde2becc6624f9662cdf504822bedfcf684a46ef0b837f38344f8"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-14-interleaved-r2",
+      "block": "confirmation-14",
+      "arm": "interleaved",
+      "repeat": 2,
+      "trace": "service/traces/confirmation-14.json",
+      "trace_sha": "68f2595433cbe5088efcdb3d42b3d30d6f7b3b0838125ba38d74c7a5e3bfbf22"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-14-whole-r2",
+      "block": "confirmation-14",
+      "arm": "whole",
+      "repeat": 2,
+      "trace": "service/traces/confirmation-14.json",
+      "trace_sha": "68f2595433cbe5088efcdb3d42b3d30d6f7b3b0838125ba38d74c7a5e3bfbf22"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-11-whole-r2",
+      "block": "confirmation-11",
+      "arm": "whole",
+      "repeat": 2,
+      "trace": "service/traces/confirmation-11.json",
+      "trace_sha": "0d55a426b5b1f744c46a92363409559926da736b0febde07caba7bc2804b6ef9"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-11-interleaved-r2",
+      "block": "confirmation-11",
+      "arm": "interleaved",
+      "repeat": 2,
+      "trace": "service/traces/confirmation-11.json",
+      "trace_sha": "0d55a426b5b1f744c46a92363409559926da736b0febde07caba7bc2804b6ef9"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-04-interleaved-r2",
+      "block": "confirmation-04",
+      "arm": "interleaved",
+      "repeat": 2,
+      "trace": "service/traces/confirmation-04.json",
+      "trace_sha": "6edf16bf236b40ab4f2782d85795bfeff5f551a7a0cf996df1eee8d15d341ae9"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-04-whole-r2",
+      "block": "confirmation-04",
+      "arm": "whole",
+      "repeat": 2,
+      "trace": "service/traces/confirmation-04.json",
+      "trace_sha": "6edf16bf236b40ab4f2782d85795bfeff5f551a7a0cf996df1eee8d15d341ae9"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-03-whole-r2",
+      "block": "confirmation-03",
+      "arm": "whole",
+      "repeat": 2,
+      "trace": "service/traces/confirmation-03.json",
+      "trace_sha": "b20ef7a8b61785050102ca76e08afbb27b914ae9403b3cb21a57c0939c835a88"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-03-interleaved-r2",
+      "block": "confirmation-03",
+      "arm": "interleaved",
+      "repeat": 2,
+      "trace": "service/traces/confirmation-03.json",
+      "trace_sha": "b20ef7a8b61785050102ca76e08afbb27b914ae9403b3cb21a57c0939c835a88"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-08-whole-r2",
+      "block": "confirmation-08",
+      "arm": "whole",
+      "repeat": 2,
+      "trace": "service/traces/confirmation-08.json",
+      "trace_sha": "acf72d04886dc5cbfa1c1455519ce38b79398b532dddb82e4863ff0a513bd9b3"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-08-interleaved-r2",
+      "block": "confirmation-08",
+      "arm": "interleaved",
+      "repeat": 2,
+      "trace": "service/traces/confirmation-08.json",
+      "trace_sha": "acf72d04886dc5cbfa1c1455519ce38b79398b532dddb82e4863ff0a513bd9b3"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-10-whole-r2",
+      "block": "confirmation-10",
+      "arm": "whole",
+      "repeat": 2,
+      "trace": "service/traces/confirmation-10.json",
+      "trace_sha": "da1009267d8ea8fccf45a4d233b198f0f9452c06bb2df63d0d74225fdf0e8da4"
+    },
+    {
+      "stage": "confirmation",
+      "id": "service-confirmation-10-interleaved-r2",
+      "block": "confirmation-10",
+      "arm": "interleaved",
+      "repeat": 2,
+      "trace": "service/traces/confirmation-10.json",
+      "trace_sha": "da1009267d8ea8fccf45a4d233b198f0f9452c06bb2df63d0d74225fdf0e8da4"
+    }
+  ],
+  "transfer": [
+    {
+      "stage": "transfer",
+      "id": "service-w08-interleaved-r1",
+      "block": "w08",
+      "arm": "interleaved",
+      "repeat": 1,
+      "trace": "service/traces/w08.json",
+      "trace_sha": "01157fbca7c5af565a14584587a298d79fb0617dc0c213a4d441facee6cb6f09"
+    },
+    {
+      "stage": "transfer",
+      "id": "service-w08-whole-r1",
+      "block": "w08",
+      "arm": "whole",
+      "repeat": 1,
+      "trace": "service/traces/w08.json",
+      "trace_sha": "01157fbca7c5af565a14584587a298d79fb0617dc0c213a4d441facee6cb6f09"
+    },
+    {
+      "stage": "transfer",
+      "id": "service-w02-whole-r1",
+      "block": "w02",
+      "arm": "whole",
+      "repeat": 1,
+      "trace": "service/traces/w02.json",
+      "trace_sha": "4070e6c3406bd8e7b45782a11f35679a7eb396c0283c9f51486693b4c1e31c56"
+    },
+    {
+      "stage": "transfer",
+      "id": "service-w02-interleaved-r1",
+      "block": "w02",
+      "arm": "interleaved",
+      "repeat": 1,
+      "trace": "service/traces/w02.json",
+      "trace_sha": "4070e6c3406bd8e7b45782a11f35679a7eb396c0283c9f51486693b4c1e31c56"
+    },
+    {
+      "stage": "transfer",
+      "id": "service-w14-interleaved-r1",
+      "block": "w14",
+      "arm": "interleaved",
+      "repeat": 1,
+      "trace": "service/traces/w14.json",
+      "trace_sha": "624a2022c66bcaa7e73d856f833a3d1e7bbbcaf6c0acb74c4f5ac36cc893d7f1"
+    },
+    {
+      "stage": "transfer",
+      "id": "service-w14-whole-r1",
+      "block": "w14",
+      "arm": "whole",
+      "repeat": 1,
+      "trace": "service/traces/w14.json",
+      "trace_sha": "624a2022c66bcaa7e73d856f833a3d1e7bbbcaf6c0acb74c4f5ac36cc893d7f1"
+    }
+  ]
+}

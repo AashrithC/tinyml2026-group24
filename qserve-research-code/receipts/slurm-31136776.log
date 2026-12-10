@@ -1,0 +1,753 @@
+layers/analyze.py: OK
+layers/continue_prompt.py: OK
+layers/plan.json: OK
+layers/run.py: OK
+src/export_evidence.py: OK
+src/identity.py: OK
+src/replay.py: OK
+writer/audit.py: OK
+writer/build-inputs.sha256: OK
+writer/build.py: OK
+writer/build.sh: OK
+writer/collision.py: OK
+writer/job.sh: OK
+writer/license.txt: OK
+writer/plan.json: OK
+writer/probe.py: OK
+writer/protocol.md: OK
+INFO 11-30 21:30:13 llm_engine.py:97] Initializing an LLM engine with config: model='/orcd/scratch/orcd/007/youngwoo/qserve-live-project/checkpoint', tokenizer='/orcd/scratch/orcd/007/youngwoo/qserve-live-project/checkpoint', tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=8192, download_dir=None, load_format=auto, tensor_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=False, kv_cache_dtype=int8, device_config=cuda, ifb_config=True, ctx_attn_mode=False, dec_attn_mode=False, attn_static_sparsity=0, seed=0)
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+[INFO] Using w4a8kv4 precision
+/orcd/scratch/orcd/007/youngwoo/qserve-live-project/omniserve/omniserve/modeling/layers/ctx_attn/ctx_attn_init.py:22: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  layer_full_attention_heads = torch.tensor(full_attention_heads[idx], device=device, dtype=dtype)
+/orcd/scratch/orcd/007/youngwoo/qserve-live-project/omniserve/omniserve/modeling/layers/ctx_attn/ctx_attn_init.py:71: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  layer_full_attention_heads = torch.tensor(full_attention_heads[idx], device=device, dtype=torch.int32)
+INFO 11-30 21:30:20 model_runner.py:240] # Retrieval GPU blocks: 12000, # Streaming GPU blocks: 0
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+Running with ifb mode
+prompt_len: 513
+completed varied-owner-r1
+prompt_len: 2304
+completed periodic-installed-r1
+prompt_len: 2304
+completed periodic-rebuilt-r1
+prompt_len: 513
+completed license-rebuilt-r1
+prompt_len: 513
+completed varied-installed-r1
+prompt_len: 2304
+completed periodic-owner-r1
+prompt_len: 513
+completed license-owner-r1
+prompt_len: 513
+completed varied-rebuilt-r1
+prompt_len: 513
+completed license-installed-r1
+prompt_len: 513
+completed varied-rebuilt-r2
+prompt_len: 513
+completed license-rebuilt-r2
+prompt_len: 513
+completed license-installed-r2
+prompt_len: 2304
+completed periodic-owner-r2
+prompt_len: 513
+completed varied-installed-r2
+prompt_len: 513
+completed varied-owner-r2
+prompt_len: 513
+completed license-owner-r2
+prompt_len: 2304
+completed periodic-installed-r2
+prompt_len: 2304
+completed periodic-rebuilt-r2
+prompt_len: 2304
+completed periodic-installed-r3
+prompt_len: 2304
+completed periodic-rebuilt-r3
+prompt_len: 513
+completed varied-installed-r3
+prompt_len: 2304
+completed periodic-owner-r3
+prompt_len: 513
+completed license-rebuilt-r3
+prompt_len: 513
+completed varied-owner-r3
+prompt_len: 513
+completed varied-rebuilt-r3
+prompt_len: 513
+completed license-owner-r3
+prompt_len: 513
+completed license-installed-r3
+{"proceed_to_new_numerical_gate": true, "original_and_rebuilt_show_key_discrepancy": true, "owner_met_reference_and_repeat_checks": true}
+INFO 11-30 21:30:26 llm_engine.py:97] Initializing an LLM engine with config: model='/orcd/scratch/orcd/007/youngwoo/qserve-live-project/checkpoint', tokenizer='/orcd/scratch/orcd/007/youngwoo/qserve-live-project/checkpoint', tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=8192, download_dir=None, load_format=auto, tensor_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=False, kv_cache_dtype=int8, device_config=cuda, ifb_config=True, ctx_attn_mode=False, dec_attn_mode=False, attn_static_sparsity=0, seed=0)
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+[INFO] Using w4a8kv4 precision
+/orcd/scratch/orcd/007/youngwoo/qserve-live-project/omniserve/omniserve/modeling/layers/ctx_attn/ctx_attn_init.py:22: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  layer_full_attention_heads = torch.tensor(full_attention_heads[idx], device=device, dtype=dtype)
+/orcd/scratch/orcd/007/youngwoo/qserve-live-project/omniserve/omniserve/modeling/layers/ctx_attn/ctx_attn_init.py:71: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  layer_full_attention_heads = torch.tensor(full_attention_heads[idx], device=device, dtype=torch.int32)
+INFO 11-30 21:30:34 model_runner.py:240] # Retrieval GPU blocks: 12000, # Streaming GPU blocks: 0
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+[INFO] USE INT4 w/ ZERO_POINTS for KV CACHE
+Running with ifb mode
+prompt_len: 128
+prompt_len: 512
+completed warm 1
+prompt_len: 128
+prompt_len: 513
+prompt_len: 128
+prompt_len: 513
+prompt_len: 128
+prompt_len: 513
+prompt_len: 128
+prompt_len: 513
+prompt_len: 128
+prompt_len: 513
+prompt_len: 128
+prompt_len: 513
+prompt_len: 128
+prompt_len: 513
+prompt_len: 128
+prompt_len: 2049
+prompt_len: 128
+prompt_len: 2049
+prompt_len: 128
+prompt_len: 2049
+prompt_len: 128
+prompt_len: 2049
+prompt_len: 128
+prompt_len: 2049
+prompt_len: 128
+prompt_len: 2049
+prompt_len: 128
+prompt_len: 2049
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+completed numerics 21
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+completed pilot 15
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+prompt_len: 128
+prompt_len: 2304
+completed placements 228
+2026-11-30T21:36:00-05:00

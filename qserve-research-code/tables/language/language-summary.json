@@ -1,0 +1,33 @@
+{
+  "articles": 32,
+  "scored_targets": 1024,
+  "arm_metrics": {
+    "direct": {
+      "nll": 2.0278595187923405,
+      "top_agreement": 1.0,
+      "absolute_loss_discrepancy": 0.0,
+      "sample_perplexity": 7.59780598015369
+    },
+    "installed": {
+      "nll": 2.050830028972807,
+      "top_agreement": 0.92138671875,
+      "absolute_loss_discrepancy": 0.18886851200139265,
+      "sample_perplexity": 7.77435136586374,
+      "identical_repeated_logits": 0
+    },
+    "owner": {
+      "nll": 2.0435242314392736,
+      "top_agreement": 0.9423828125,
+      "absolute_loss_discrepancy": 0.16207881429987064,
+      "sample_perplexity": 7.717760501239492,
+      "identical_repeated_logits": 1024
+    }
+  },
+  "owner_minus_installed_nats": -0.007305797533533373,
+  "bootstrap_95": [
+    -0.02416329219345445,
+    0.009497282505741611
+  ],
+  "articles_lower_loss": 18,
+  "omit_most_favorable": -0.003489453592351038
+}

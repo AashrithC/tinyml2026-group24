@@ -1,0 +1,239 @@
+{
+  "language": {
+    "articles_first_censored_by_shared_off_target": 28,
+    "paired_article_metrics": {
+      "at_least_one_stock_differs_owner": {
+        "articles_with_positive_count": 30,
+        "count_or_repeat_averaged_count": 99.0,
+        "mean": 0.0966796875,
+        "percentile_95": [
+          0.076171875,
+          0.119140625
+        ]
+      },
+      "both_stock_agree_but_differ_from_owner": {
+        "articles_with_positive_count": 20,
+        "count_or_repeat_averaged_count": 31.0,
+        "mean": 0.0302734375,
+        "percentile_95": [
+          0.01953125,
+          0.0419921875
+        ]
+      },
+      "delta_absolute_nll_discrepancy": {
+        "mean": -0.026789697701521988,
+        "percentile_95": [
+          -0.040063556625623234,
+          -0.013625086913516594
+        ]
+      },
+      "delta_nll": {
+        "mean": -0.007305797533533331,
+        "percentile_95": [
+          -0.02416329219345447,
+          0.009497282505741729
+        ]
+      },
+      "delta_top_agrees_direct": {
+        "articles_with_positive_count": 19,
+        "count_or_repeat_averaged_count": 21.5,
+        "mean": 0.02099609375,
+        "percentile_95": [
+          0.0087890625,
+          0.03369140625
+        ]
+      },
+      "delta_top_hits_target": {
+        "articles_with_positive_count": 14,
+        "count_or_repeat_averaged_count": 8.5,
+        "mean": 0.00830078125,
+        "percentile_95": [
+          0.00146484375,
+          0.01513671875
+        ]
+      },
+      "direct_nll": {
+        "mean": 2.0278595187923405,
+        "percentile_95": [
+          1.787987679196697,
+          2.2721804118509037
+        ]
+      },
+      "direct_top_hits_target": {
+        "articles_with_positive_count": 32,
+        "count_or_repeat_averaged_count": 579.0,
+        "mean": 0.5654296875,
+        "percentile_95": [
+          0.5224609375,
+          0.609375
+        ]
+      },
+      "each_stock_vs_owner": {
+        "articles_with_positive_count": 30,
+        "count_or_repeat_averaged_count": 69.0,
+        "mean": 0.0673828125,
+        "percentile_95": [
+          0.05322265625,
+          0.08251953125
+        ]
+      },
+      "installed_top_hits_target": {
+        "articles_with_positive_count": 32,
+        "count_or_repeat_averaged_count": 568.5,
+        "mean": 0.55517578125,
+        "percentile_95": [
+          0.513671875,
+          0.5986328125
+        ]
+      },
+      "owner_differs_from_both": {
+        "articles_with_positive_count": 24,
+        "count_or_repeat_averaged_count": 39.0,
+        "mean": 0.0380859375,
+        "percentile_95": [
+          0.02734375,
+          0.0498046875
+        ]
+      },
+      "owner_nll": {
+        "mean": 2.0435242314392736,
+        "percentile_95": [
+          1.8079266244228211,
+          2.286956185519915
+        ]
+      },
+      "owner_repeat_changed_top": {
+        "articles_with_positive_count": 0,
+        "count_or_repeat_averaged_count": 0.0,
+        "mean": 0.0
+      },
+      "owner_top_hits_target": {
+        "articles_with_positive_count": 32,
+        "count_or_repeat_averaged_count": 577.0,
+        "mean": 0.5634765625,
+        "percentile_95": [
+          0.521484375,
+          0.6083984375
+        ]
+      },
+      "stock_nll": {
+        "mean": 2.0508300289728068,
+        "percentile_95": [
+          1.81383031919442,
+          2.291868754511381
+        ]
+      },
+      "stock_r1_vs_owner": {
+        "articles_with_positive_count": 30,
+        "count_or_repeat_averaged_count": 66.0,
+        "mean": 0.064453125,
+        "percentile_95": [
+          0.05078125,
+          0.0791015625
+        ]
+      },
+      "stock_r2_vs_owner": {
+        "articles_with_positive_count": 29,
+        "count_or_repeat_averaged_count": 72.0,
+        "mean": 0.0703125,
+        "percentile_95": [
+          0.0537109375,
+          0.087890625
+        ]
+      },
+      "stock_repeat_changed_top": {
+        "articles_with_positive_count": 26,
+        "count_or_repeat_averaged_count": 68.0,
+        "mean": 0.06640625,
+        "percentile_95": [
+          0.048828125,
+          0.0859375
+        ]
+      }
+    },
+    "stock_diverged_on_greedy_prefix": {
+      "a00": {
+        "j": 2,
+        "stock_ids": [
+          1174,
+          662
+        ]
+      },
+      "a06": {
+        "j": 3,
+        "stock_ids": [
+          574,
+          7882
+        ]
+      },
+      "a29": {
+        "j": 3,
+        "stock_ids": [
+          10411,
+          53342
+        ]
+      },
+      "a31": {
+        "j": 1,
+        "stock_ids": [
+          25949,
+          5536
+        ]
+      }
+    }
+  },
+  "verified_exports": {},
+  "writer": {
+    "distinct_affected_across_writers_and_repeats": 390,
+    "per_writer": {
+      "installed": {
+        "K_any_exact_difference": 863,
+        "K_position_zero_wrong": 0,
+        "K_tested": 4320,
+        "K_wrong": 764,
+        "V_any_exact_difference": 0,
+        "V_position_zero_wrong": 0,
+        "V_tested": 4320,
+        "V_wrong": 0,
+        "bad_close_reverse_rotation": 8,
+        "bad_exact_second_rotation": 764,
+        "both_close_second_given_any_bad": 394,
+        "distinct_K_fields_with_any_wrong_across_repeats": 344,
+        "heads_with_any_bad_field": 395,
+        "neither_exact_K_reference": 0
+      },
+      "owner": {
+        "K_any_exact_difference": 0,
+        "K_position_zero_wrong": 0,
+        "K_tested": 4320,
+        "K_wrong": 0,
+        "V_any_exact_difference": 0,
+        "V_position_zero_wrong": 0,
+        "V_tested": 4320,
+        "V_wrong": 0,
+        "bad_close_reverse_rotation": 0,
+        "bad_exact_second_rotation": 0,
+        "both_close_second_given_any_bad": 0,
+        "distinct_K_fields_with_any_wrong_across_repeats": 0,
+        "heads_with_any_bad_field": 0,
+        "neither_exact_K_reference": 0
+      },
+      "rebuilt": {
+        "K_any_exact_difference": 894,
+        "K_position_zero_wrong": 0,
+        "K_tested": 4320,
+        "K_wrong": 788,
+        "V_any_exact_difference": 0,
+        "V_position_zero_wrong": 0,
+        "V_tested": 4320,
+        "V_wrong": 0,
+        "bad_close_reverse_rotation": 5,
+        "bad_exact_second_rotation": 788,
+        "both_close_second_given_any_bad": 408,
+        "distinct_K_fields_with_any_wrong_across_repeats": 336,
+        "heads_with_any_bad_field": 410,
+        "neither_exact_K_reference": 0
+      }
+    }
+  }
+}

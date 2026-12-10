@@ -1,0 +1,10 @@
+{
+  "parent_archive_sha256": "246a1e4385c69db6c39fcac82d8e3b909d0c4a542420639445e8d1aa826e034d",
+  "parent_index_sha256": "2dc74209894c3457e900a74dc1f26819dc1384d965a7055cbeab0715f3c6e392",
+  "parent_rows": 945,
+  "retained_rows": 768,
+  "retained_index_sha256": "17b9bca883e4e385bfcde52c11d713283a2e63f1bc771bf051f3a4f99dcd9845",
+  "files_verified": 1471,
+  "original_files_retained": 1028,
+  "selection": "All writer, language, free-generation, service, repaired-collision and stock layer-raw ledgers; no allocator, watermark or reference ledgers."
+}
