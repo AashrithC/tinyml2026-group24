@@ -1,3 +1,0 @@
-2026-11-30T21:49:21-05:00
-{"eligible": true, "active_calibration_windows": 4, "estimated_seconds": 2129.351825892751, "wall_minutes": 54, "measured_block_seconds": {"calibration-01": 110.969, "calibration-05": 119.518, "calibration-09": 82.934, "calibration-13": 123.165}}
-9daa6714b48a169fdaf486f3caecfebf858b1b179b60c0a8accb8325eec236ae  service-source.zip

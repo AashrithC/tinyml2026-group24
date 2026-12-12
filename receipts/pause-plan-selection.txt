@@ -1,4 +1,0 @@
-2026-11-30T21:50:23-05:00
-eb986dd980091794396067c0bcb810d493e1fd70176453826aec76abe503e30c  pause-plan.md
-Calibration observed. No confirmation outcomes inspected.
-31140089|PENDING|Unknown

@@ -1,0 +1,556 @@
+{
+  "pieces-1p5x": {
+    "job": "ta-01M9BVS87C8NYCTGFBXJQ46AZR",
+    "arms": [
+      {
+        "condition": [
+          "1p5x",
+          1024,
+          8
+        ],
+        "outcomes": {
+          "gap": 51,
+          "met": 223,
+          "both": 149,
+          "first": 345
+        },
+        "means": {
+          "joint_pass_pct": 29.036458333333332,
+          "ttft_ms": 1819.8749333372396,
+          "worst_gap_ms": 92.7040441640625,
+          "excess_gap_ms": 26.069833786458332,
+          "completion_ms": 8523.802769145834,
+          "goodput": 0.6393535891036484,
+          "completion_rate": 4.817603882545672,
+          "cut_prompts": 56.75,
+          "interposed_decodes": 170.25
+        }
+      },
+      {
+        "condition": [
+          "1p5x",
+          1024,
+          4
+        ],
+        "outcomes": {
+          "first": 553,
+          "met": 205,
+          "gap": 3,
+          "both": 7
+        },
+        "means": {
+          "joint_pass_pct": 26.692708333333332,
+          "ttft_ms": 2780.382929313802,
+          "worst_gap_ms": 72.17821499348959,
+          "excess_gap_ms": 0.60064890625,
+          "completion_ms": 8736.722279503907,
+          "goodput": 0.573412785724418,
+          "completion_rate": 4.547248827177414,
+          "cut_prompts": 56.75,
+          "interposed_decodes": 397.25
+        }
+      },
+      {
+        "condition": [
+          "1p5x",
+          1024,
+          16
+        ],
+        "outcomes": {
+          "gap": 265,
+          "both": 414,
+          "met": 85,
+          "first": 4
+        },
+        "means": {
+          "joint_pass_pct": 11.067708333333334,
+          "ttft_ms": 1315.4819118710939,
+          "worst_gap_ms": 154.61595883984376,
+          "excess_gap_ms": 424.8179732096354,
+          "completion_ms": 8442.687529903646,
+          "goodput": 0.25891953774340803,
+          "completion_rate": 4.9225271255136125,
+          "cut_prompts": 56.75,
+          "interposed_decodes": 56.75
+        }
+      }
+    ],
+    "paired_comparisons": [
+      {
+        "reference": [
+          "1p5x",
+          1024,
+          16
+        ],
+        "candidate": [
+          "1p5x",
+          1024,
+          8
+        ],
+        "token_mismatches": 0,
+        "failure_transitions": {
+          "gap -> gap": 51,
+          "gap -> met": 140,
+          "gap -> both": 9,
+          "both -> first": 276,
+          "both -> both": 138,
+          "met -> met": 83,
+          "gap -> first": 65,
+          "first -> both": 2,
+          "first -> first": 2,
+          "met -> first": 2
+        },
+        "differences": {
+          "joint_pass_pct": {
+            "mean": 17.96875,
+            "ci95": [
+              3.3854166666666665,
+              39.192708333333336
+            ],
+            "per_window": {
+              "fresh-01": 2.0833333333333335,
+              "fresh-02": 0.0,
+              "fresh-03": 84.375,
+              "fresh-04": 0.0,
+              "fresh-05": 0.0,
+              "fresh-06": 30.208333333333332,
+              "fresh-07": 0.0,
+              "fresh-08": 27.083333333333332
+            }
+          },
+          "ttft_ms": {
+            "mean": 504.3930214661458,
+            "ci95": [
+              291.3657907994791,
+              703.0924946666665
+            ]
+          },
+          "worst_gap_ms": {
+            "mean": -61.911914675781254,
+            "ci95": [
+              -80.58369928515626,
+              -42.209598037760415
+            ]
+          },
+          "excess_gap_ms": {
+            "mean": -398.74813942317707,
+            "ci95": [
+              -598.2182169609375,
+              -205.38804486848957
+            ]
+          },
+          "completion_ms": {
+            "mean": 81.11523924218739,
+            "ci95": [
+              -116.091276863281,
+              264.30252619010395
+            ]
+          },
+          "goodput": {
+            "mean": 0.3804340513602403,
+            "ci95": [
+              0.0699976096292967,
+              0.8234245827393077
+            ]
+          },
+          "completion_rate": {
+            "mean": -0.10492324296794026,
+            "ci95": [
+              -0.1744480480545721,
+              -0.04916599240726677
+            ]
+          },
+          "cut_prompts": {
+            "mean": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "interposed_decodes": {
+            "mean": 113.5,
+            "ci95": [
+              100.0,
+              128.25
+            ]
+          }
+        }
+      },
+      {
+        "reference": [
+          "1p5x",
+          1024,
+          4
+        ],
+        "candidate": [
+          "1p5x",
+          1024,
+          8
+        ],
+        "token_mismatches": 0,
+        "failure_transitions": {
+          "first -> gap": 19,
+          "met -> gap": 25,
+          "met -> met": 180,
+          "first -> both": 146,
+          "first -> first": 345,
+          "first -> met": 43,
+          "gap -> gap": 3,
+          "both -> gap": 4,
+          "both -> both": 3
+        },
+        "differences": {
+          "joint_pass_pct": {
+            "mean": 2.3437500000000004,
+            "ci95": [
+              -6.901041666666666,
+              11.848958333333336
+            ],
+            "per_window": {
+              "fresh-01": -22.916666666666668,
+              "fresh-02": 0.0,
+              "fresh-03": 16.66666666666667,
+              "fresh-04": 0.0,
+              "fresh-05": 0.0,
+              "fresh-06": 0.0,
+              "fresh-07": -3.125,
+              "fresh-08": 28.125
+            }
+          },
+          "ttft_ms": {
+            "mean": -960.5079959765625,
+            "ci95": [
+              -1240.7241722382814,
+              -640.6995110507812
+            ]
+          },
+          "worst_gap_ms": {
+            "mean": 20.525829170572912,
+            "ci95": [
+              11.620816997395831,
+              29.602189075520826
+            ]
+          },
+          "excess_gap_ms": {
+            "mean": 25.469184880208335,
+            "ci95": [
+              4.2829360520833335,
+              56.351328768229166
+            ]
+          },
+          "completion_ms": {
+            "mean": -212.919510358073,
+            "ci95": [
+              -475.4947111822918,
+              83.10577479817698
+            ]
+          },
+          "goodput": {
+            "mean": 0.06594080337923033,
+            "ci95": [
+              -0.11970869371033468,
+              0.2586836143456144
+            ]
+          },
+          "completion_rate": {
+            "mean": 0.27035505536825777,
+            "ci95": [
+              0.1812850153927379,
+              0.35571824390011003
+            ]
+          },
+          "cut_prompts": {
+            "mean": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "interposed_decodes": {
+            "mean": -227.0,
+            "ci95": [
+              -256.5,
+              -200.0
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "pieces-2x": {
+    "job": "ta-01M9BVS87CVPHJQPHRGKDGVJRR",
+    "arms": [
+      {
+        "condition": [
+          "2x",
+          1024,
+          8
+        ],
+        "outcomes": {
+          "both": 197,
+          "gap": 48,
+          "first": 420,
+          "met": 103
+        },
+        "means": {
+          "joint_pass_pct": 13.411458333333334,
+          "ttft_ms": 2564.493050565104,
+          "worst_gap_ms": 96.67128289973958,
+          "excess_gap_ms": 24.60789848177083,
+          "completion_ms": 9639.866791096354,
+          "goodput": 0.3328176991920198,
+          "completion_rate": 5.022661745209703,
+          "cut_prompts": 56.75,
+          "interposed_decodes": 170.25
+        }
+      },
+      {
+        "condition": [
+          "2x",
+          1024,
+          4
+        ],
+        "outcomes": {
+          "first": 699,
+          "met": 38,
+          "both": 31
+        },
+        "means": {
+          "joint_pass_pct": 4.947916666666667,
+          "ttft_ms": 3834.1355417291666,
+          "worst_gap_ms": 76.097116953125,
+          "excess_gap_ms": 3.423494404947917,
+          "completion_ms": 9866.200508869792,
+          "goodput": 0.11932781577363544,
+          "completion_rate": 4.664903808979358,
+          "cut_prompts": 56.75,
+          "interposed_decodes": 397.25
+        }
+      },
+      {
+        "condition": [
+          "2x",
+          1024,
+          16
+        ],
+        "outcomes": {
+          "gap": 162,
+          "both": 500,
+          "first": 12,
+          "met": 94
+        },
+        "means": {
+          "joint_pass_pct": 12.239583333333334,
+          "ttft_ms": 1931.378754717448,
+          "worst_gap_ms": 155.53779811197916,
+          "excess_gap_ms": 459.5938317239583,
+          "completion_ms": 9360.679545898438,
+          "goodput": 0.3339866791011592,
+          "completion_rate": 5.194707739080627,
+          "cut_prompts": 56.75,
+          "interposed_decodes": 56.75
+        }
+      }
+    ],
+    "paired_comparisons": [
+      {
+        "reference": [
+          "2x",
+          1024,
+          16
+        ],
+        "candidate": [
+          "2x",
+          1024,
+          8
+        ],
+        "token_mismatches": 0,
+        "failure_transitions": {
+          "gap -> both": 39,
+          "gap -> gap": 48,
+          "both -> both": 155,
+          "both -> first": 345,
+          "first -> first": 9,
+          "gap -> first": 43,
+          "gap -> met": 32,
+          "met -> met": 71,
+          "met -> first": 23,
+          "first -> both": 3
+        },
+        "differences": {
+          "joint_pass_pct": {
+            "mean": 1.171875,
+            "ci95": [
+              -5.598958333333333,
+              8.072916666666666
+            ],
+            "per_window": {
+              "fresh-01": 0.0,
+              "fresh-02": 0.0,
+              "fresh-03": 18.75,
+              "fresh-04": 0.0,
+              "fresh-05": 0.0,
+              "fresh-06": -17.708333333333332,
+              "fresh-07": 0.0,
+              "fresh-08": 8.333333333333332
+            }
+          },
+          "ttft_ms": {
+            "mean": 633.1142958476562,
+            "ci95": [
+              566.0212189283853,
+              694.2178805403646
+            ]
+          },
+          "worst_gap_ms": {
+            "mean": -58.86651521223958,
+            "ci95": [
+              -80.30266600520832,
+              -35.28874290104166
+            ]
+          },
+          "excess_gap_ms": {
+            "mean": -434.9859332421875,
+            "ci95": [
+              -647.9985549895833,
+              -219.19192925651043
+            ]
+          },
+          "completion_ms": {
+            "mean": 279.18724519791635,
+            "ci95": [
+              -51.6376713697922,
+              579.0542555859372
+            ]
+          },
+          "goodput": {
+            "mean": -0.0011689799091394414,
+            "ci95": [
+              -0.2022765514291396,
+              0.16892348131375848
+            ]
+          },
+          "completion_rate": {
+            "mean": -0.17204599387092434,
+            "ci95": [
+              -0.2505698874071669,
+              -0.10119653126138062
+            ]
+          },
+          "cut_prompts": {
+            "mean": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "interposed_decodes": {
+            "mean": 113.5,
+            "ci95": [
+              100.0,
+              128.25
+            ]
+          }
+        }
+      },
+      {
+        "reference": [
+          "2x",
+          1024,
+          4
+        ],
+        "candidate": [
+          "2x",
+          1024,
+          8
+        ],
+        "token_mismatches": 0,
+        "failure_transitions": {
+          "first -> both": 197,
+          "first -> gap": 47,
+          "first -> first": 393,
+          "first -> met": 62,
+          "met -> met": 37,
+          "met -> gap": 1,
+          "both -> met": 4,
+          "both -> first": 27
+        },
+        "differences": {
+          "joint_pass_pct": {
+            "mean": 8.463541666666666,
+            "ci95": [
+              1.171875,
+              18.619791666666668
+            ],
+            "per_window": {
+              "fresh-01": 0.0,
+              "fresh-02": 0.0,
+              "fresh-03": 18.75,
+              "fresh-04": 0.0,
+              "fresh-05": 0.0,
+              "fresh-06": 37.5,
+              "fresh-07": -1.0416666666666667,
+              "fresh-08": 12.5
+            }
+          },
+          "ttft_ms": {
+            "mean": -1269.6424911640624,
+            "ci95": [
+              -1507.4471192760416,
+              -981.3371951979166
+            ]
+          },
+          "worst_gap_ms": {
+            "mean": 20.57416594661459,
+            "ci95": [
+              6.232167678385419,
+              32.59769944010417
+            ]
+          },
+          "excess_gap_ms": {
+            "mean": 21.184404076822915,
+            "ci95": [
+              -1.1782628841145835,
+              48.393054377604166
+            ]
+          },
+          "completion_ms": {
+            "mean": -226.3337177734378,
+            "ci95": [
+              -603.0031290377608,
+              167.02997099218737
+            ]
+          },
+          "goodput": {
+            "mean": 0.21348988341838437,
+            "ci95": [
+              0.025637425654946658,
+              0.49426418807236333
+            ]
+          },
+          "completion_rate": {
+            "mean": 0.35775793623034513,
+            "ci95": [
+              0.3025611035453681,
+              0.40858766373901934
+            ]
+          },
+          "cut_prompts": {
+            "mean": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "interposed_decodes": {
+            "mean": -227.0,
+            "ci95": [
+              -256.5,
+              -200.0
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

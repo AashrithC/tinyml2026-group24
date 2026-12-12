@@ -1,1 +1,5 @@
 context/
+paper/
+out/
+.venv/
+__pycache__/
