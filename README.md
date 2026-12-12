@@ -3,7 +3,7 @@
 **MIT 6.5940 TinyML and Efficient AI Computing · Fall 2026 · Group 24**<br>
 Sebastian Acevedo · Grant Hu · Youngwoo (John) Tahk · Aashrith Chejerla
 
-Paper: coming soon · Upstream fix: [mit-han-lab/omniserve#84](https://github.com/mit-han-lab/omniserve/pull/84) (draft)
+Paper: [PDF](Repairing_QServe_s_Four_Bit_KV_Cache.pdf) · Upstream fix: [mit-han-lab/omniserve#84](https://github.com/mit-han-lab/omniserve/pull/84)
 
 ## In short
 
@@ -105,4 +105,4 @@ Our code is under the Apache License 2.0 ([LICENSE](LICENSE)). Third-party code 
 
 ## Upstream fix
 
-We submitted the fix to QServe's official repository as a draft pull request: [mit-han-lab/omniserve#84](https://github.com/mit-han-lab/omniserve/pull/84).
+We submitted the fix to QServe's official repository as a pull request: [mit-han-lab/omniserve#84](https://github.com/mit-han-lab/omniserve/pull/84).
